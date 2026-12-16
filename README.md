@@ -89,7 +89,7 @@ Every sheet carries the same title block with the client, address, pool size, de
 1. **Spec and equipment sheet.** A table of finishes, equipment and fixture counts that stays in step with the design, printed as its own page.
 2. **Grading and drainage.** Relative elevations, flow arrows, and channel and pop-up drain symbols on the plan.
 3. **Gunite sheet pack.** Wall, rebar and shell details for gunite pools.
-4. **Radius callouts and staking points.** Radius labels (R 3'-0") on curved sides on LP-101, and optional control points for staking out a freeform pool.
+4. **Staking points.** Optional control points for staking out a freeform pool. (Radius labels on LP-101 shipped in 0.1.88.)
 5. **Standard detail library.** Ready-made 2D sections (wall and coping, skimmer, light, rail) added to the set by pool type.
 
 ### Later
