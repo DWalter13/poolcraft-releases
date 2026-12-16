@@ -82,6 +82,8 @@ Every sheet carries the same title block with the client, address, pool size, de
 | LP-106 Mfr dig sheet | The maker's dig sheet for a fiberglass model, imported from your own PDF |
 | LP-107 Specs | Equipment schedule, finishes, safety items and general notes, filled from the design where it can (new in 0.1.93) |
 
+**Add your own sheets** (new in 0.1.111): Sheets > Add sheet… or the + beside the sheet tabs adds a plan sheet, like LP-101A Grading and drainage, that shows the LP-101 plan at the same scale with only the layers you pick. Name it, number it and place it anywhere in the set, and leave that layer off LP-101 so it prints once.
+
 ![LP-101 Layout sheet shown in place in the Poolcraft window, dark theme](images/sheet-lp-101.png)
 
 ## Roadmap
@@ -96,9 +98,8 @@ Every sheet carries the same title block with the client, address, pool size, de
 6. **Proposal from the same file.** A customer proposal that updates as the design changes.
 7. **Dig day on your phone.** Staking points, depths and A/B measurements on site, from the saved design.
 8. **Aerial backdrop.** Draw the pool over an aerial photo, drone shot or survey image of the yard.
-9. **Add your own sheets.** Add extra sheets to the set, like grading and drainage on a page of its own.
 
-The spec and equipment sheet (LP-107) shipped in 0.1.93, and grading and drainage in 0.1.106.
+The spec and equipment sheet (LP-107) shipped in 0.1.93, grading and drainage in 0.1.106, and adding your own sheets in 0.1.111.
 
 ### Later
 
