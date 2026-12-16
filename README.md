@@ -79,6 +79,7 @@ Every sheet carries the same title block with the client, address, pool size, de
 | LP-104A A/B | Field A/B measurement sheet at 18" or 24" spacing (vinyl) |
 | LP-105 Plumbing | Home runs from each fixture to the equipment pad |
 | LP-106 Mfr dig sheet | The maker's dig sheet for a fiberglass model, imported from your own PDF |
+| LP-107 Specs | Equipment schedule, finishes, safety items and general notes, filled from the design where it can (new in 0.1.93) |
 
 ![LP-101 Layout sheet shown in place in the Poolcraft window, dark theme](images/sheet-lp-101.png)
 
@@ -86,11 +87,12 @@ Every sheet carries the same title block with the client, address, pool size, de
 
 ### Next up
 
-1. **Spec and equipment sheet.** A table of finishes, equipment and fixture counts that stays in step with the design, printed as its own page.
-2. **Grading and drainage.** Relative elevations, flow arrows, and channel and pop-up drain symbols on the plan.
-3. **Gunite sheet pack.** Wall, rebar and shell details for gunite pools.
-4. **Staking points.** Optional control points for staking out a freeform pool. (Radius labels on LP-101 shipped in 0.1.88.)
-5. **Standard detail library.** Ready-made 2D sections (wall and coping, skimmer, light, rail) added to the set by pool type.
+1. **Grading and drainage.** Relative elevations, flow arrows, and channel and pop-up drain symbols on the plan.
+2. **Gunite sheet pack.** Wall, rebar and shell details for gunite pools.
+3. **Staking points.** Optional control points for staking out a freeform pool. (Radius labels on LP-101 shipped in 0.1.88.)
+4. **Standard detail library.** Ready-made 2D sections (wall and coping, skimmer, light, rail) added to the set by pool type.
+
+The spec and equipment sheet (LP-107) shipped in 0.1.93.
 
 ### Later
 
