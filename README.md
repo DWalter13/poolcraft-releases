@@ -1,1 +1,99 @@
-# poolcraft-releases
+# Poolcraft
+
+Pool design and construction sheets for residential pool builders. Draw the pool, deck and site in 2D, watch the takeoff update as you go, and print a full 11 × 17 construction set as one PDF.
+
+This page holds the Windows installers and update files. It doesn't hold the source code.
+
+## Download
+
+**[Download the latest Windows installer](https://github.com/DWalter13/poolcraft-releases/releases/latest)**, the file named `Poolcraft_<version>_x64-setup.exe`.
+
+- The installer isn't code-signed yet, so Windows may show **"Windows protected your PC"** the first time. Click **More info**, then **Run anyway**.
+- After that, Poolcraft checks for updates each time it opens and offers **Install now** or **Later**. You don't need to come back here.
+- Designs save as `.poolcraft` files. Double-click one to open it in Poolcraft.
+
+## The new look
+
+In December 2026 Poolcraft got a complete redesign to look and work like professional CAD software.
+
+### Before (early December 2026)
+
+![Poolcraft before the redesign: a row of text buttons across the top, a light grid and one long settings column on the right](images/before-early-december.png)
+
+### After (version 0.1.80, dark theme)
+
+![Poolcraft after the redesign: menu bar, icon tool rail, options bar, rulers, dark drafting canvas, Properties and Layers on the right and sheet tabs along the bottom](images/after-dark.png)
+
+What changed:
+
+- **Menu bar and tool rail.** File, Edit, View, Draw, Annotate, Sheets and Help menus, plus an icon tool rail where every tool has a one-key shortcut.
+- **Options bar.** The selected object's length, width, corner radius and rotation, with Move, Rotate 90°, Mirror and Duplicate.
+- **Drafting canvas.** CAD-style linework, hatched deck, rulers in feet, a heavier grid line every 20 ft, and grips to resize and reshape.
+- **Zoom and pan.** Mouse-wheel zoom at the cursor, Space+drag or middle-drag to pan, and zoom to fit.
+- **Side dock.** Properties, Project, Survey and Takeoff tabs, with a Layers list where each kind of object can be hidden or locked.
+- **Status bar.** Cursor X and Y, Snap, Grid, Object snap, Ortho and North toggles, grid size and sheet scale.
+- **Sheet tabs.** Flip between the drawing and each print sheet along the bottom, like CAD layout tabs.
+- **Start screen.** New design, Open, the example design, recent designs and what's new.
+- **Dark and light themes.** Poolcraft follows your Windows setting by default, and the View menu can set it to dark or light.
+
+### Light theme, with a fiberglass model
+
+![Poolcraft in the light theme with a River Pools D36 fiberglass model placed in the example design](images/after-light-fiberglass.png)
+
+## What Poolcraft does
+
+### Draw
+
+- Rectangle and freeform pools with curved sides and rounded corners, spas, steps, benches and tanning ledges.
+- Concrete deck and wood deck, house, equipment pad and property line (drawn, or entered by bearing and distance from a survey).
+- Fences with gates, gas, electric, water, sewer and septic lines, easements and setback lines, and plain lines.
+- **What is it:** turn any outline or line into a pool, deck, house, pad, fence, utility line and more without drawing it again.
+- Dimensions and callouts with leaders.
+
+### Work precisely
+
+- Type exact feet and inches while drawing, or into any size field (`16'-6"`).
+- Object snaps to corners, midpoints, centers, crossings and edges, plus Ortho.
+- Measure tool for distances and angles.
+- Box select, Delete, and undo and redo for every change.
+
+### Vinyl, gunite and fiberglass
+
+- Vinyl pools get depth profiles with a hopper floor, plus pool kit, liner and A/B sheets.
+- Fiberglass: pick from 35 River Pools shells and the pool takes the model's real outline, steps, bench and tanning ledge, with the maker's gallons, depths and surface area. The model name prints in the middle of the pool.
+
+### Live takeoff
+
+Concrete SF and CY (with deck thickness and waste), wood deck SF, gallons, interior and liner SF, excavation, lot coverage and a concrete price, all updating as you draw.
+
+### Construction set
+
+Every sheet carries the same title block with the client, address, pool size, depth, steps, concrete SF and gallons. Export the set as one multi-page 11 × 17 PDF.
+
+| Sheet | What it shows |
+| --- | --- |
+| LP-101 Layout | Site plan with house, deck, setbacks, fences, utilities, dimensions and callouts |
+| LP-102 Dig | Depth zones and dig sections |
+| LP-103 Pool kit | Wall panel layout and parts list (vinyl) |
+| LP-104 Liner | Liner drawing with hopper, steps and wall heights (vinyl) |
+| LP-104A A/B | Field A/B measurement sheet at 18" or 24" spacing (vinyl) |
+| LP-105 Plumbing | Home runs from each fixture to the equipment pad |
+| LP-106 Mfr dig sheet | The maker's dig sheet for a fiberglass model, imported from your own PDF |
+
+![LP-101 Layout sheet shown in place in the Poolcraft window, dark theme](images/sheet-lp-101.png)
+
+## Roadmap
+
+### Next up
+
+1. **Spec and equipment sheet.** A table of finishes, equipment and fixture counts that stays in step with the design, printed as its own page.
+2. **Grading and drainage.** Relative elevations, flow arrows, and channel and pop-up drain symbols on the plan.
+3. **Gunite sheet pack.** Wall, rebar and shell details for gunite pools.
+4. **Radius callouts and staking points.** Radius labels (R 3'-0") on curved sides on LP-101, and optional control points for staking out a freeform pool.
+5. **Standard detail library.** Ready-made 2D sections (wall and coping, skimmer, light, rail) added to the set by pool type.
+
+### Later
+
+- **Signed Windows installer**, so Windows stops showing the "protected your PC" warning.
+- **Android app** for working on a tablet or phone.
+- **3D view**, once the 2D construction set and takeoff are fully trusted.
