@@ -91,6 +91,11 @@ Every sheet carries the same title block with the client, address, pool size, de
 2. **Gunite sheet pack.** Wall, rebar and shell details for gunite pools.
 3. **Staking points.** Optional control points for staking out a freeform pool. (Radius labels on LP-101 shipped in 0.1.88.)
 4. **Standard detail library.** Ready-made 2D sections (wall and coping, skimmer, light, rail) added to the set by pool type.
+5. **Supplier order packet.** The panel kit, liner, equipment and coping from your design in one sheet you can send to your distributor.
+6. **Liner replacement mode.** Enter A/B measurements of an existing pool and get the liner drawing, takeoff and an order sheet for any liner maker.
+7. **Proposal from the same file.** A customer proposal that updates as the design changes.
+8. **Dig day on your phone.** Staking points, depths and A/B measurements on site, from the saved design.
+9. **Aerial backdrop.** Draw the pool over an aerial photo, drone shot or survey image of the yard.
 
 The spec and equipment sheet (LP-107) shipped in 0.1.93.
 
