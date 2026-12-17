@@ -61,11 +61,12 @@ What changed:
 ### Vinyl, gunite and fiberglass
 
 - Vinyl pools get depth profiles with a hopper floor, plus pool kit, liner and A/B sheets.
+- Gunite pools get a wall section, rebar schedule and standard details, and Live Takeoff lists the rebar to order (new in 0.1.114).
 - Fiberglass: pick from 35 River Pools shells and the pool takes the model's real outline, steps, bench and tanning ledge, with the maker's gallons, depths and surface area. The model name prints in the middle of the pool.
 
 ### Live takeoff
 
-Concrete SF and CY (with deck thickness and waste), wood deck SF, gallons, interior and liner SF, excavation, lot coverage and a concrete price, all updating as you draw.
+Concrete SF and CY (with deck thickness and waste), wood deck SF, gunite shell yards and rebar, gallons, interior and liner SF, excavation, lot coverage and a concrete price, all updating as you draw.
 
 ### Construction set
 
@@ -76,7 +77,9 @@ Every sheet carries the same title block with the client, address, pool size, de
 | LP-101 Layout | Site plan with house, deck, setbacks, fences, utilities, grading and drainage, dimensions and callouts |
 | LP-102 Dig | Depth zones and dig sections |
 | LP-103 Pool kit | Wall panel layout and parts list (vinyl) |
+| LP-103 Shell and steel | Typical wall section, rebar schedule with laps, sticks and pounds, and shell notes (gunite, new in 0.1.114) |
 | LP-104 Liner | Liner drawing with hopper, steps and wall heights (vinyl) |
+| LP-104 Gunite details | Skimmer, main drain, light niche, return, steps, and coping, tile and bond beam (gunite, new in 0.1.114) |
 | LP-104A A/B | Field A/B measurement sheet at 18" or 24" spacing (vinyl) |
 | LP-105 Plumbing | Home runs from each fixture to the equipment pad |
 | LP-106 Mfr dig sheet | The maker's dig sheet for a fiberglass model, imported from your own PDF |
@@ -90,16 +93,15 @@ Every sheet carries the same title block with the client, address, pool size, de
 
 ### Next up
 
-1. **Gunite sheet pack.** Wall, rebar and shell details for gunite pools.
-2. **Staking points.** Optional control points for staking out a freeform pool. (Radius labels on LP-101 shipped in 0.1.88.)
-3. **Standard detail library.** Ready-made 2D sections (wall and coping, skimmer, light, rail) added to the set by pool type.
-4. **Supplier order packet.** The panel kit, liner, equipment and coping from your design in one sheet you can send to your distributor.
-5. **Liner replacement mode.** Enter A/B measurements of an existing pool and get the liner drawing, takeoff and an order sheet for any liner maker.
-6. **Proposal from the same file.** A customer proposal that updates as the design changes.
-7. **Dig day on your phone.** Staking points, depths and A/B measurements on site, from the saved design.
-8. **Aerial backdrop.** Draw the pool over an aerial photo, drone shot or survey image of the yard.
+1. **Staking points.** Optional control points for staking out a freeform pool. (Radius labels on LP-101 shipped in 0.1.88.)
+2. **Standard detail library.** Ready-made 2D sections (wall and coping, skimmer, light, rail) added to the set by pool type.
+3. **Supplier order packet.** The panel kit, liner, equipment and coping from your design in one sheet you can send to your distributor.
+4. **Liner replacement mode.** Enter A/B measurements of an existing pool and get the liner drawing, takeoff and an order sheet for any liner maker.
+5. **Proposal from the same file.** A customer proposal that updates as the design changes.
+6. **Dig day on your phone.** Staking points, depths and A/B measurements on site, from the saved design.
+7. **Aerial backdrop.** Draw the pool over an aerial photo, drone shot or survey image of the yard.
 
-The spec and equipment sheet (LP-107) shipped in 0.1.93, grading and drainage in 0.1.106, and adding your own sheets in 0.1.111.
+The spec and equipment sheet (LP-107) shipped in 0.1.93, grading and drainage in 0.1.106, adding your own sheets in 0.1.111, and the gunite sheet pack in 0.1.114.
 
 ### Later
 
