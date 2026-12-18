@@ -44,17 +44,19 @@ What changed:
 
 ### Draw
 
-- Rectangle and freeform pools with curved sides and rounded corners, spas, steps, benches and tanning ledges.
-- Concrete deck and wood deck, house, equipment pad and property line (drawn, or entered by bearing and distance from a survey).
+- Rectangle and freeform pools with curved sides and rounded corners, spas, steps, benches and tanning ledges. Steps, benches and ledges follow rounded pool corners.
+- **Steps, ladders and rails** (new in 0.1.125): straight, diagonal and radius corner steps in either shallow corner, acrylic drop-in steps for vinyl pools (4', 6' and 8' straight, 6' and 8' French curve, or a 90° corner), and a Ladder / rail tool for ladders, an in-wall ladder (vinyl), handrails and grab rails.
+- Concrete deck and wood deck, plus existing decks that print dashed and stay out of the concrete takeoff (new in 0.1.116), house, equipment pad and property line (drawn, or entered by bearing and distance from a survey).
 - Fences with gates, gas, electric, water, sewer and septic lines, easements and setback lines, and plain lines.
 - **What is it:** turn any outline or line into a pool, deck, house, pad, fence, utility line and more without drawing it again.
 - Dimensions and callouts with leaders.
-- **Grading and drainage:** spot grades, flow arrows, area, pop-up and channel drains, and deck slope arrows, with elevations from the top of coping (new in 0.1.106).
+- **Grading and drainage:** spot grades, flow arrows, area, pop-up and channel drains, and deck slope arrows, with elevations from the top of coping (new in 0.1.106). A Deck drain tool lays a channel drain along a deck edge or house wall in two clicks (new in 0.1.116).
 
 ### Work precisely
 
 - Type exact feet and inches while drawing, or into any size field (`16'-6"`).
 - Object snaps to corners, midpoints, centers, crossings and edges, plus Ortho.
+- **Polar** (new in 0.1.119): lines lock to 90° and 45°, or turn square off the side you just drew, and stop exactly on another line they meet.
 - Measure tool for distances and angles.
 - Box select, Delete, and undo and redo for every change.
 
@@ -62,7 +64,8 @@ What changed:
 
 - Vinyl pools get depth profiles with a hopper floor, plus pool kit, liner and A/B sheets.
 - Gunite pools get a wall section, rebar schedule and standard details, and Live Takeoff lists the rebar to order (new in 0.1.114).
-- Fiberglass: pick from 35 River Pools shells and the pool takes the model's real outline, steps, bench and tanning ledge, with the maker's gallons, depths and surface area. The model name prints in the middle of the pool.
+- Fiberglass: pick from 35 River Pools shells and the pool takes the model's real outline, steps, bench and tanning ledge, with the maker's gallons, depths and surface area. The model name prints in the middle of the pool, and the plan shows it as a shell with a bead line, radius steps and rounded benches (new in 0.1.116).
+- Every River Pools dig sheet comes with Poolcraft, so LP-106 shows the picked model's sheet with nothing to import (new in 0.1.116).
 
 ### Live takeoff
 
@@ -76,13 +79,13 @@ Every sheet carries the same title block with the client, address, pool size, de
 | --- | --- |
 | LP-101 Layout | Site plan with house, deck, setbacks, fences, utilities, grading and drainage, dimensions and callouts |
 | LP-102 Dig | Depth zones and dig sections |
-| LP-103 Pool kit | Wall panel layout and parts list (vinyl) |
+| LP-103 Pool kit | Wall panel layout and parts list (vinyl), with acrylic steps, ladders and rails by part number (new in 0.1.125) |
 | LP-103 Shell and steel | Typical wall section, rebar schedule with laps, sticks and pounds, and shell notes (gunite, new in 0.1.114) |
 | LP-104 Liner | Liner drawing with hopper, steps and wall heights (vinyl) |
 | LP-104 Gunite details | Skimmer, main drain, light niche, return, steps, and coping, tile and bond beam (gunite, new in 0.1.114) |
 | LP-104A A/B | Field A/B measurement sheet at 18" or 24" spacing (vinyl) |
 | LP-105 Plumbing | Home runs from each fixture to the equipment pad |
-| LP-106 Mfr dig sheet | The maker's dig sheet for a fiberglass model, imported from your own PDF |
+| LP-106 Mfr dig sheet | The maker's dig sheet for a fiberglass model, built in for all 35 River Pools models (new in 0.1.116), or imported from your own PDF |
 | LP-107 Specs | Equipment schedule, finishes, safety items and general notes, filled from the design where it can (new in 0.1.93) |
 
 **Add your own sheets** (new in 0.1.111): Sheets > Add sheet… or the + beside the sheet tabs adds a plan sheet, like LP-101A Grading and drainage, that shows the LP-101 plan at the same scale with only the layers you pick. Name it, number it and place it anywhere in the set, and leave that layer off LP-101 so it prints once.
@@ -100,8 +103,9 @@ Every sheet carries the same title block with the client, address, pool size, de
 5. **Proposal from the same file.** A customer proposal that updates as the design changes.
 6. **Dig day on your phone.** Staking points, depths and A/B measurements on site, from the saved design.
 7. **Aerial backdrop.** Draw the pool over an aerial photo, drone shot or survey image of the yard.
+8. **Quick tutorial and help docs.** A short tour for new users that you can skip and open again from the Help menu, plus a help page covering every tool and sheet.
 
-The spec and equipment sheet (LP-107) shipped in 0.1.93, grading and drainage in 0.1.106, adding your own sheets in 0.1.111, and the gunite sheet pack in 0.1.114.
+The spec and equipment sheet (LP-107) shipped in 0.1.93, grading and drainage in 0.1.106, adding your own sheets in 0.1.111, the gunite sheet pack in 0.1.114, existing decks and built-in dig sheets in 0.1.116, polar snapping in 0.1.119, and corner steps, acrylic steps and ladders in 0.1.125.
 
 ### Later
 
