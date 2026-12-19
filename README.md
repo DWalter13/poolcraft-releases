@@ -50,6 +50,7 @@ What changed:
 - Fences with gates, gas, electric, water, sewer and septic lines, easements and setback lines, and plain lines.
 - **What is it:** turn any outline or line into a pool, deck, house, pad, fence, utility line and more without drawing it again.
 - Dimensions and callouts with leaders.
+- **Staking points** (new in 0.1.130): a numbered stake at every corner of the pool and spa and along each curve, each measured from two control points (the house corners nearest the pool, or two points you click), with a staking sheet for the layout crew.
 - **Grading and drainage:** spot grades, flow arrows, area, pop-up and channel drains, and deck slope arrows, with elevations from the top of coping (new in 0.1.106). A Deck drain tool lays a channel drain along a deck edge or house wall in two clicks (new in 0.1.116).
 
 ### Work precisely
@@ -62,7 +63,7 @@ What changed:
 
 ### Vinyl, gunite and fiberglass
 
-- Vinyl pools get depth profiles with a hopper floor, plus pool kit, liner and A/B sheets.
+- Vinyl pools get depth profiles with a hopper, sport or flat floor, plus pool kit, liner and A/B sheets. Sport bottoms and short hopper pools draw correctly on the dig sheet (new in 0.1.126).
 - Gunite pools get a wall section, rebar schedule and standard details, and Live Takeoff lists the rebar to order (new in 0.1.114).
 - Fiberglass: pick from 35 River Pools shells and the pool takes the model's real outline, steps, bench and tanning ledge, with the maker's gallons, depths and surface area. The model name prints in the middle of the pool, and the plan shows it as a shell with a bead line, radius steps and rounded benches (new in 0.1.116).
 - Every River Pools dig sheet comes with Poolcraft, so LP-106 shows the picked model's sheet with nothing to import (new in 0.1.116).
@@ -78,7 +79,7 @@ Every sheet carries the same title block with the client, address, pool size, de
 | Sheet | What it shows |
 | --- | --- |
 | LP-101 Layout | Site plan with house, deck, setbacks, fences, utilities, grading and drainage, dimensions and callouts |
-| LP-102 Dig | Depth zones and dig sections |
+| LP-102 Dig | Depth zones and dig sections, with the depth labels taken from the pool's own depths (new in 0.1.126) |
 | LP-103 Pool kit | Wall panel layout and parts list (vinyl), with acrylic steps, ladders and rails by part number (new in 0.1.125) |
 | LP-103 Shell and steel | Typical wall section, rebar schedule with laps, sticks and pounds, and shell notes (gunite, new in 0.1.114) |
 | LP-104 Liner | Liner drawing with hopper, steps and wall heights (vinyl) |
@@ -88,7 +89,7 @@ Every sheet carries the same title block with the client, address, pool size, de
 | LP-106 Mfr dig sheet | The maker's dig sheet for a fiberglass model, built in for all 35 River Pools models (new in 0.1.116), or imported from your own PDF |
 | LP-107 Specs | Equipment schedule, finishes, safety items and general notes, filled from the design where it can (new in 0.1.93) |
 
-**Add your own sheets** (new in 0.1.111): Sheets > Add sheet… or the + beside the sheet tabs adds a plan sheet, like LP-101A Grading and drainage, that shows the LP-101 plan at the same scale with only the layers you pick. Name it, number it and place it anywhere in the set, and leave that layer off LP-101 so it prints once.
+**Add your own sheets** (new in 0.1.111): Sheets > Add sheet… or the + beside the sheet tabs adds a plan sheet, like LP-101A Grading and drainage, that shows the LP-101 plan at the same scale with only the layers you pick. Name it, number it and place it anywhere in the set, and leave that layer off LP-101 so it prints once. A **Staking plan** sheet (new in 0.1.130) shows the stakes and control points with a staking table: the tape from each control point, and how far along and out from the line between them.
 
 ![LP-101 Layout sheet shown in place in the Poolcraft window, dark theme](images/sheet-lp-101.png)
 
@@ -96,19 +97,16 @@ Every sheet carries the same title block with the client, address, pool size, de
 
 ### Next up
 
-1. **Staking points.** Optional control points for staking out a freeform pool. (Radius labels on LP-101 shipped in 0.1.88.)
-2. **Standard detail library.** Ready-made 2D sections (wall and coping, skimmer, light, rail) added to the set by pool type.
-3. **Supplier order packet.** The panel kit, liner, equipment and coping from your design in one sheet you can send to your distributor.
-4. **Liner replacement mode.** Enter A/B measurements of an existing pool and get the liner drawing, takeoff and an order sheet for any liner maker.
+1. **Standard detail library.** Ready-made 2D sections (wall and coping, skimmer, light, rail) added to the set by pool type.
+2. **Liner replacement mode.** Enter A/B measurements of an existing pool and get the liner drawing, takeoff and an order sheet for any liner maker.
+3. **Aerial backdrop.** Draw the pool over an aerial photo, drone shot or survey image of the yard. Then type the job address and Poolcraft pulls the aerial photo and parcel lines for the lot from public map data at true scale, starting with Indiana. Parcel lines come in for reference only, not as survey lines.
+4. **Quick tutorial and help docs.** A short tour for new users that you can skip and open again from the Help menu, plus a help page covering every tool and sheet.
 5. **Proposal from the same file.** A customer proposal that updates as the design changes.
-6. **Dig day on your phone.** Staking points, depths and A/B measurements on site, from the saved design.
-7. **Aerial backdrop.** Draw the pool over an aerial photo, drone shot or survey image of the yard.
-8. **Quick tutorial and help docs.** A short tour for new users that you can skip and open again from the Help menu, plus a help page covering every tool and sheet.
 
-The spec and equipment sheet (LP-107) shipped in 0.1.93, grading and drainage in 0.1.106, adding your own sheets in 0.1.111, the gunite sheet pack in 0.1.114, existing decks and built-in dig sheets in 0.1.116, polar snapping in 0.1.119, and corner steps, acrylic steps and ladders in 0.1.125.
+The spec and equipment sheet (LP-107) shipped in 0.1.93, grading and drainage in 0.1.106, adding your own sheets in 0.1.111, the gunite sheet pack in 0.1.114, existing decks and built-in dig sheets in 0.1.116, polar snapping in 0.1.119, corner steps, acrylic steps and ladders in 0.1.125, dig sheet fixes for sport bottoms and short hoppers in 0.1.126, and staking points in 0.1.130.
 
 ### Later
 
 - **Signed Windows installer**, so Windows stops showing the "protected your PC" warning.
-- **Android app** for working on a tablet or phone.
+- **Android app** for working on a tablet or phone, including the job site: the stake list, dig depths and A/B measurements from the saved design.
 - **3D view**, once the 2D construction set and takeoff are fully trusted.
