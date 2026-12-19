@@ -47,6 +47,7 @@ What changed:
 - Rectangle and freeform pools with curved sides and rounded corners, spas, steps, benches and tanning ledges. Steps, benches and ledges follow rounded pool corners.
 - **Steps, ladders and rails** (new in 0.1.125): straight, diagonal and radius corner steps in either shallow corner, acrylic drop-in steps for vinyl pools (4', 6' and 8' straight, 6' and 8' French curve, or a 90° corner), and a Ladder / rail tool for ladders, an in-wall ladder (vinyl), handrails and grab rails.
 - Concrete deck and wood deck, plus existing decks that print dashed and stay out of the concrete takeoff (new in 0.1.116), house, equipment pad and property line (drawn, or entered by bearing and distance from a survey).
+- **Aerial backdrop** (new in 0.1.153): draw the pool over an aerial photo, drone shot or survey picture. Import it, then pick two points and type the real distance to put it at true scale. For an Indiana job, type the address and Poolcraft brings in the state's aerial photo of the lot at true scale, with the county parcel line marked for reference only, not as a survey. It shows on screen only, unless you tick it to print in light gray on LP-101.
 - Fences with gates, gas, electric, water, sewer and septic lines, easements and setback lines, and plain lines.
 - **What is it:** turn any outline or line into a pool, deck, house, pad, fence, utility line and more without drawing it again.
 - **Coping on the pool** (new in 0.1.135): pick THREE·SIXTY·FIVE, poured, stone or paver, precast or brick coping, with its width, overhang and piece length. It draws around the pool with its pieces or joints and prints on LP-101. THREE·SIXTY·FIVE works on vinyl and fiberglass, is the fiberglass default, and draws 2" wide (new in 0.1.138).
@@ -111,11 +112,10 @@ Every sheet carries the same title block with the client, address, pool size, de
 ### Next up
 
 1. **More parts on the drawing.** Coping and pool fittings are on the drawing now. More parts follow, drawn where the 3D view can use them later.
-2. **Aerial backdrop.** Draw the pool over an aerial photo, drone shot or survey image of the yard. Then type the job address and Poolcraft pulls the aerial photo and parcel lines for the lot from public map data at true scale, starting with Indiana. Parcel lines come in for reference only, not as survey lines.
-3. **Quick tutorial and help docs.** A short tour for new users that you can skip and open again from the Help menu, plus a help page covering every tool and sheet.
-4. **Proposal from the same file.** A customer proposal that updates as the design changes.
+2. **Quick tutorial and help docs.** A short tour for new users that you can skip and open again from the Help menu, plus a help page covering every tool and sheet.
+3. **Proposal from the same file.** A customer proposal that updates as the design changes.
 
-The spec and equipment sheet (LP-107) shipped in 0.1.93, grading and drainage in 0.1.106, adding your own sheets in 0.1.111, the gunite sheet pack in 0.1.114, existing decks and built-in dig sheets in 0.1.116, polar snapping in 0.1.119, corner steps, acrylic steps and ladders in 0.1.125, dig sheet fixes for sport bottoms and short hoppers in 0.1.126, staking points in 0.1.130, coping on the pool in 0.1.135, pool fittings on the drawing in 0.1.141, the unsaved-changes question in 0.1.146, and liner replacement mode in 0.1.149.
+The spec and equipment sheet (LP-107) shipped in 0.1.93, grading and drainage in 0.1.106, adding your own sheets in 0.1.111, the gunite sheet pack in 0.1.114, existing decks and built-in dig sheets in 0.1.116, polar snapping in 0.1.119, corner steps, acrylic steps and ladders in 0.1.125, dig sheet fixes for sport bottoms and short hoppers in 0.1.126, staking points in 0.1.130, coping on the pool in 0.1.135, pool fittings on the drawing in 0.1.141, the unsaved-changes question in 0.1.146, liner replacement mode in 0.1.149, and the aerial backdrop in 0.1.153.
 
 ### Later
 
