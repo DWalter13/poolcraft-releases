@@ -52,6 +52,9 @@ What changed:
 - **What is it:** turn any outline or line into a pool, deck, house, pad, fence, utility line and more without drawing it again.
 - **Coping on the pool** (new in 0.1.135): pick THREE·SIXTY·FIVE, poured, stone or paver, precast or brick coping, with its width, overhang and piece length. It draws around the pool with its pieces or joints and prints on LP-101. THREE·SIXTY·FIVE works on vinyl and fiberglass, is the fiberglass default, and draws 2" wide (new in 0.1.138).
 - **Pool fittings on the drawing** (new in 0.1.141): the skimmers, returns, main drains, lights and cover box from LP-105 show on the drawing on their own layer, and print on LP-101 when you tick them. Their tags move clear of ladders, rails and steps (new in 0.1.142).
+- **Diving boards, slides and water features** (new in 0.1.159): the Pool parts tool places 6', 8' and 10' diving boards and straight or curved slides with their clearance zone ahead, plus deck jets, bubblers and sheer descents. Boards and slides print on LP-101; water features have their own layer.
+- **Pool covers** (new in 0.1.159): pick a safety cover and Poolcraft draws its anchors around the pool at your offset and spacing, or pick an autocover and it draws the tracks, the box and the lid.
+- **Equipment pad detail** (new in 0.1.159): place the pump, filter, heater or heat pump and chlorinator on the pad, or let Lay out pad arrange them. They move with the pad and show on LP-105 Plumbing, and LP-107 Specs lists them.
 - Dimensions and callouts with leaders.
 - **Staking points** (new in 0.1.130): a numbered stake at every corner of the pool and spa and along each curve, each measured from two control points (the house corners nearest the pool, or two points you click), with a staking sheet for the layout crew.
 - **Grading and drainage:** spot grades, flow arrows, area, pop-up and channel drains, and deck slope arrows, with elevations from the top of coping (new in 0.1.106). A Deck drain tool lays a channel drain along a deck edge or house wall in two clicks (new in 0.1.116).
@@ -92,7 +95,7 @@ Every sheet carries the same title block with the client, address, pool size, de
 
 | Sheet | What it shows |
 | --- | --- |
-| LP-101 Layout | Site plan with house, deck, coping, setbacks, fences, utilities, grading and drainage, dimensions and callouts, plus pool fittings when you tick them |
+| LP-101 Layout | Site plan with house, deck, coping, setbacks, fences, utilities, grading and drainage, dimensions and callouts, diving boards and slides with their clearance zones (new in 0.1.159), plus pool fittings, water features and covers when you tick them |
 | LP-102 Dig | Depth zones and dig sections, with the depth labels taken from the pool's own depths (new in 0.1.126) |
 | LP-103 Pool kit | Wall panel layout and parts list (vinyl), with acrylic steps, ladders and rails by part number (new in 0.1.125) |
 | LP-103 Shell and steel | Typical wall section, rebar schedule with laps, sticks and pounds, and shell notes (gunite, new in 0.1.114) |
@@ -100,7 +103,7 @@ Every sheet carries the same title block with the client, address, pool size, de
 | LP-104 Gunite details | Skimmer, main drain, light niche, return, steps, and coping, tile and bond beam (gunite, new in 0.1.114) |
 | LP-104A A/B | Field A/B measurement sheet at 18" or 24" spacing (vinyl); on a liner replacement, the tapes as measured |
 | LP-104B Liner order | Liner order for any liner maker: the job, the liner, the pool as measured, the floor, steps and notes (liner replacement, new in 0.1.149) |
-| LP-105 Plumbing | Home runs from each fixture to the equipment pad |
+| LP-105 Plumbing | Home runs from each fixture to the equipment pad, with the pump, filter, heater and chlorinator drawn on the pad (new in 0.1.159) |
 | LP-106 Mfr dig sheet | The maker's dig sheet for a fiberglass model, built in for all 35 River Pools models (new in 0.1.116), or imported from your own PDF |
 | LP-107 Specs | Equipment schedule, finishes, safety items and general notes, filled from the design where it can (new in 0.1.93) |
 
@@ -112,13 +115,12 @@ Every sheet carries the same title block with the client, address, pool size, de
 
 ### Next up
 
-1. **More parts on the drawing.** Coping and pool fittings are on the drawing now. More parts follow, drawn where the 3D view can use them later.
-2. **Proposal from the same file.** A customer proposal that updates as the design changes.
+1. **3D view.** See the pool, deck and parts in 3D from the same drawing, once the 2D construction set and takeoff are fully trusted.
+2. **Proposal from the same file.** A one-sheet customer proposal with the 3D picture, the layout, the options and the price, updated as the design changes.
 
-The spec and equipment sheet (LP-107) shipped in 0.1.93, grading and drainage in 0.1.106, adding your own sheets in 0.1.111, the gunite sheet pack in 0.1.114, existing decks and built-in dig sheets in 0.1.116, polar snapping in 0.1.119, corner steps, acrylic steps and ladders in 0.1.125, dig sheet fixes for sport bottoms and short hoppers in 0.1.126, staking points in 0.1.130, coping on the pool in 0.1.135, pool fittings on the drawing in 0.1.141, the unsaved-changes question in 0.1.146, liner replacement mode in 0.1.149, the aerial backdrop in 0.1.153, and the quick tour and help pages in 0.1.156.
+The spec and equipment sheet (LP-107) shipped in 0.1.93, grading and drainage in 0.1.106, adding your own sheets in 0.1.111, the gunite sheet pack in 0.1.114, existing decks and built-in dig sheets in 0.1.116, polar snapping in 0.1.119, corner steps, acrylic steps and ladders in 0.1.125, dig sheet fixes for sport bottoms and short hoppers in 0.1.126, staking points in 0.1.130, coping on the pool in 0.1.135, pool fittings on the drawing in 0.1.141, the unsaved-changes question in 0.1.146, liner replacement mode in 0.1.149, the aerial backdrop in 0.1.153, the quick tour and help pages in 0.1.156, and diving boards, slides, water features, covers and pad equipment in 0.1.159.
 
 ### Later
 
 - **Signed Windows installer**, so Windows stops showing the "protected your PC" warning.
 - **Android app** for working on a tablet or phone, including the job site: the stake list, dig depths and A/B measurements from the saved design.
-- **3D view**, once the 2D construction set and takeoff are fully trusted.
