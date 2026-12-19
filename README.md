@@ -49,6 +49,8 @@ What changed:
 - Concrete deck and wood deck, plus existing decks that print dashed and stay out of the concrete takeoff (new in 0.1.116), house, equipment pad and property line (drawn, or entered by bearing and distance from a survey).
 - Fences with gates, gas, electric, water, sewer and septic lines, easements and setback lines, and plain lines.
 - **What is it:** turn any outline or line into a pool, deck, house, pad, fence, utility line and more without drawing it again.
+- **Coping on the pool** (new in 0.1.135): pick THREE·SIXTY·FIVE, poured, stone or paver, precast or brick coping, with its width, overhang and piece length. It draws around the pool with its pieces or joints and prints on LP-101. THREE·SIXTY·FIVE works on vinyl and fiberglass, is the fiberglass default, and draws 2" wide (new in 0.1.138).
+- **Pool fittings on the drawing** (new in 0.1.141): the skimmers, returns, main drains, lights and cover box from LP-105 show on the drawing on their own layer, and print on LP-101 when you tick them. Their tags move clear of ladders, rails and steps (new in 0.1.142).
 - Dimensions and callouts with leaders.
 - **Staking points** (new in 0.1.130): a numbered stake at every corner of the pool and spa and along each curve, each measured from two control points (the house corners nearest the pool, or two points you click), with a staking sheet for the layout crew.
 - **Grading and drainage:** spot grades, flow arrows, area, pop-up and channel drains, and deck slope arrows, with elevations from the top of coping (new in 0.1.106). A Deck drain tool lays a channel drain along a deck edge or house wall in two clicks (new in 0.1.116).
@@ -60,6 +62,7 @@ What changed:
 - **Polar** (new in 0.1.119): lines lock to 90° and 45°, or turn square off the side you just drew, and stop exactly on another line they meet.
 - Measure tool for distances and angles.
 - Box select, Delete, and undo and redo for every change.
+- New and Open ask before they replace a design with changes that aren't saved to a file (new in 0.1.146).
 
 ### Vinyl, gunite and fiberglass
 
@@ -67,6 +70,15 @@ What changed:
 - Gunite pools get a wall section, rebar schedule and standard details, and Live Takeoff lists the rebar to order (new in 0.1.114).
 - Fiberglass: pick from 35 River Pools shells and the pool takes the model's real outline, steps, bench and tanning ledge, with the maker's gallons, depths and surface area. The model name prints in the middle of the pool, and the plan shows it as a shell with a bead line, radius steps and rounded benches (new in 0.1.116).
 - Every River Pools dig sheet comes with Poolcraft, so LP-106 shows the picked model's sheet with nothing to import (new in 0.1.116).
+
+### Liner replacement
+
+New in 0.1.149. **File > New liner replacement…**, or **Liner replacement** on the start screen, starts a job for an existing vinyl pool that needs a new liner. New design still starts a new build.
+
+- Type the A/B tapes from the field form, or paste them in. Poolcraft draws the pool from them, lays it out with the shallow end on the left, and flags any mark that can't be plotted or is off the spacing.
+- A drawn pool works too, for rectangles and other standard shapes.
+- The set is just LP-104 Liner, LP-104A A/B (with the tapes your crew took) and the new LP-104B Liner order, which any liner maker can read.
+- The Takeoff tab shows the liner area, perimeter, liner wall and the water to refill.
 
 ### Live takeoff
 
@@ -78,13 +90,14 @@ Every sheet carries the same title block with the client, address, pool size, de
 
 | Sheet | What it shows |
 | --- | --- |
-| LP-101 Layout | Site plan with house, deck, setbacks, fences, utilities, grading and drainage, dimensions and callouts |
+| LP-101 Layout | Site plan with house, deck, coping, setbacks, fences, utilities, grading and drainage, dimensions and callouts, plus pool fittings when you tick them |
 | LP-102 Dig | Depth zones and dig sections, with the depth labels taken from the pool's own depths (new in 0.1.126) |
 | LP-103 Pool kit | Wall panel layout and parts list (vinyl), with acrylic steps, ladders and rails by part number (new in 0.1.125) |
 | LP-103 Shell and steel | Typical wall section, rebar schedule with laps, sticks and pounds, and shell notes (gunite, new in 0.1.114) |
 | LP-104 Liner | Liner drawing with hopper, steps and wall heights (vinyl) |
 | LP-104 Gunite details | Skimmer, main drain, light niche, return, steps, and coping, tile and bond beam (gunite, new in 0.1.114) |
-| LP-104A A/B | Field A/B measurement sheet at 18" or 24" spacing (vinyl) |
+| LP-104A A/B | Field A/B measurement sheet at 18" or 24" spacing (vinyl); on a liner replacement, the tapes as measured |
+| LP-104B Liner order | Liner order for any liner maker: the job, the liner, the pool as measured, the floor, steps and notes (liner replacement, new in 0.1.149) |
 | LP-105 Plumbing | Home runs from each fixture to the equipment pad |
 | LP-106 Mfr dig sheet | The maker's dig sheet for a fiberglass model, built in for all 35 River Pools models (new in 0.1.116), or imported from your own PDF |
 | LP-107 Specs | Equipment schedule, finishes, safety items and general notes, filled from the design where it can (new in 0.1.93) |
@@ -97,13 +110,12 @@ Every sheet carries the same title block with the client, address, pool size, de
 
 ### Next up
 
-1. **Standard detail library.** Ready-made 2D sections (wall and coping, skimmer, light, rail) added to the set by pool type.
-2. **Liner replacement mode.** Enter A/B measurements of an existing pool and get the liner drawing, takeoff and an order sheet for any liner maker.
-3. **Aerial backdrop.** Draw the pool over an aerial photo, drone shot or survey image of the yard. Then type the job address and Poolcraft pulls the aerial photo and parcel lines for the lot from public map data at true scale, starting with Indiana. Parcel lines come in for reference only, not as survey lines.
-4. **Quick tutorial and help docs.** A short tour for new users that you can skip and open again from the Help menu, plus a help page covering every tool and sheet.
-5. **Proposal from the same file.** A customer proposal that updates as the design changes.
+1. **More parts on the drawing.** Coping and pool fittings are on the drawing now. More parts follow, drawn where the 3D view can use them later.
+2. **Aerial backdrop.** Draw the pool over an aerial photo, drone shot or survey image of the yard. Then type the job address and Poolcraft pulls the aerial photo and parcel lines for the lot from public map data at true scale, starting with Indiana. Parcel lines come in for reference only, not as survey lines.
+3. **Quick tutorial and help docs.** A short tour for new users that you can skip and open again from the Help menu, plus a help page covering every tool and sheet.
+4. **Proposal from the same file.** A customer proposal that updates as the design changes.
 
-The spec and equipment sheet (LP-107) shipped in 0.1.93, grading and drainage in 0.1.106, adding your own sheets in 0.1.111, the gunite sheet pack in 0.1.114, existing decks and built-in dig sheets in 0.1.116, polar snapping in 0.1.119, corner steps, acrylic steps and ladders in 0.1.125, dig sheet fixes for sport bottoms and short hoppers in 0.1.126, and staking points in 0.1.130.
+The spec and equipment sheet (LP-107) shipped in 0.1.93, grading and drainage in 0.1.106, adding your own sheets in 0.1.111, the gunite sheet pack in 0.1.114, existing decks and built-in dig sheets in 0.1.116, polar snapping in 0.1.119, corner steps, acrylic steps and ladders in 0.1.125, dig sheet fixes for sport bottoms and short hoppers in 0.1.126, staking points in 0.1.130, coping on the pool in 0.1.135, pool fittings on the drawing in 0.1.141, the unsaved-changes question in 0.1.146, and liner replacement mode in 0.1.149.
 
 ### Later
 
