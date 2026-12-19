@@ -64,6 +64,7 @@ What changed:
 - Measure tool for distances and angles.
 - Box select, Delete, and undo and redo for every change.
 - New and Open ask before they replace a design with changes that aren't saved to a file (new in 0.1.146).
+- **Quick tour and help** (new in 0.1.156): Help > Tutorial walks through the workspace in ten short steps, and Help > Help topics has a searchable page for every tool and sheet. Press F1, or the ? on the options bar, for help with the tool or sheet you're on. New installs see the tour once; skip it any time.
 
 ### Vinyl, gunite and fiberglass
 
@@ -112,10 +113,9 @@ Every sheet carries the same title block with the client, address, pool size, de
 ### Next up
 
 1. **More parts on the drawing.** Coping and pool fittings are on the drawing now. More parts follow, drawn where the 3D view can use them later.
-2. **Quick tutorial and help docs.** A short tour for new users that you can skip and open again from the Help menu, plus a help page covering every tool and sheet.
-3. **Proposal from the same file.** A customer proposal that updates as the design changes.
+2. **Proposal from the same file.** A customer proposal that updates as the design changes.
 
-The spec and equipment sheet (LP-107) shipped in 0.1.93, grading and drainage in 0.1.106, adding your own sheets in 0.1.111, the gunite sheet pack in 0.1.114, existing decks and built-in dig sheets in 0.1.116, polar snapping in 0.1.119, corner steps, acrylic steps and ladders in 0.1.125, dig sheet fixes for sport bottoms and short hoppers in 0.1.126, staking points in 0.1.130, coping on the pool in 0.1.135, pool fittings on the drawing in 0.1.141, the unsaved-changes question in 0.1.146, liner replacement mode in 0.1.149, and the aerial backdrop in 0.1.153.
+The spec and equipment sheet (LP-107) shipped in 0.1.93, grading and drainage in 0.1.106, adding your own sheets in 0.1.111, the gunite sheet pack in 0.1.114, existing decks and built-in dig sheets in 0.1.116, polar snapping in 0.1.119, corner steps, acrylic steps and ladders in 0.1.125, dig sheet fixes for sport bottoms and short hoppers in 0.1.126, staking points in 0.1.130, coping on the pool in 0.1.135, pool fittings on the drawing in 0.1.141, the unsaved-changes question in 0.1.146, liner replacement mode in 0.1.149, the aerial backdrop in 0.1.153, and the quick tour and help pages in 0.1.156.
 
 ### Later
 
