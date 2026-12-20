@@ -68,6 +68,8 @@ What changed:
 - Box select, Delete, and undo and redo for every change.
 - New and Open ask before they replace a design with changes that aren't saved to a file (new in 0.1.146).
 - **Quick tour and help** (new in 0.1.156): Help > Tutorial walks through the workspace in ten short steps, and Help > Help topics has a searchable page for every tool and sheet. Press F1, or the ? on the options bar, for help with the tool or sheet you're on. New installs see the tour once; skip it any time.
+- **Report a problem** (new in 0.1.201): Help > Report a problem… sends a note and the design you have open to the Poolcraft team in one step. Add your email for an answer, or untick the design if you'd rather not send it.
+- Designs saved by older versions keep opening: every update is checked against designs saved by each earlier version of Poolcraft (new in 0.1.201).
 
 ### Vinyl, gunite and fiberglass
 
@@ -141,7 +143,7 @@ Every sheet carries the same title block with the client, address, pool size, de
 
 1. **Proposal from the same file.** A one-sheet customer proposal with the 3D picture, the layout, the options and the price, updated as the design changes.
 
-The spec and equipment sheet (LP-107) shipped in 0.1.93, grading and drainage in 0.1.106, adding your own sheets in 0.1.111, the gunite sheet pack in 0.1.114, existing decks and built-in dig sheets in 0.1.116, polar snapping in 0.1.119, corner steps, acrylic steps and ladders in 0.1.125, dig sheet fixes for sport bottoms and short hoppers in 0.1.126, staking points in 0.1.130, coping on the pool in 0.1.135, pool fittings on the drawing in 0.1.141, the unsaved-changes question in 0.1.146, liner replacement mode in 0.1.149, the aerial backdrop in 0.1.153, the quick tour and help pages in 0.1.156, diving boards, slides, water features, covers and pad equipment in 0.1.159, the 3D view (still a work in progress) in 0.1.163, the two-column tool rail with the backdrop in the Survey tab in 0.1.171, photo renders in 0.1.191, and the Models tab with your own model imports in 0.1.196.
+The spec and equipment sheet (LP-107) shipped in 0.1.93, grading and drainage in 0.1.106, adding your own sheets in 0.1.111, the gunite sheet pack in 0.1.114, existing decks and built-in dig sheets in 0.1.116, polar snapping in 0.1.119, corner steps, acrylic steps and ladders in 0.1.125, dig sheet fixes for sport bottoms and short hoppers in 0.1.126, staking points in 0.1.130, coping on the pool in 0.1.135, pool fittings on the drawing in 0.1.141, the unsaved-changes question in 0.1.146, liner replacement mode in 0.1.149, the aerial backdrop in 0.1.153, the quick tour and help pages in 0.1.156, diving boards, slides, water features, covers and pad equipment in 0.1.159, the 3D view (still a work in progress) in 0.1.163, the two-column tool rail with the backdrop in the Survey tab in 0.1.171, photo renders in 0.1.191, the Models tab with your own model imports in 0.1.196, and Report a problem in 0.1.201.
 
 ### Later
 
