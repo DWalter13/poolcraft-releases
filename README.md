@@ -85,6 +85,19 @@ New in 0.1.149. **File > New liner replacement…**, or **Liner replacement** on
 - The set is just LP-104 Liner, LP-104A A/B (with the tapes your crew took) and the new LP-104B Liner order, which any liner maker can read.
 - The Takeoff tab shows the liner area, perimeter, liner wall and the water to refill.
 
+### 3D view (work in progress)
+
+New in 0.1.163, and still a work in progress: some sizes are stand-ins, and trees, plants and furniture are still to come.
+
+- The **3D** tab next to **Model** (or **View > 3D view**) builds the job in 3D straight from the drawing, so it always matches the plan: pool walls and floor from your depths, steps, coping, decks, the house, the equipment pad, fences, rails, boards, slides, covers and fittings, all set in lawn.
+- Drag to turn, right-drag to slide, wheel to zoom. **3D**, **Top**, **Front**, **Side** and **Steps** jump to those angles, **Water** shows or hides the water, and **Save picture…** saves the view as a PNG. Hiding a layer hides it in 3D too.
+- Steps step down like the dig sheet, and a handrail is the classic 4-bend deck-mounted rail. **File > Open sample project** opens a real 18 × 36 vinyl job to look around (new in 0.1.182).
+- **Photo renders** (new in the next update): **Render…** turns the view into a photo-style picture with real sunlight and shadows, a blue sky and water you can see into. Pick the size, the quality and where the sun is, and save a PNG. No gaming graphics card needed: it runs on ordinary laptop graphics, and slower graphics just take longer.
+
+![The 3D tab in the Poolcraft window, dark theme, with the sample project's 18 × 36 vinyl pool, steps, handrail, deck and lawn](images/3d-view.jpg)
+
+![A photo render of the sample project: rippled blue water, broom-finish deck and poured coping, the handrail by the house, lawn and a blue sky](images/3d-photo-render.jpg)
+
 ### Live takeoff
 
 Concrete SF and CY (with deck thickness and waste), wood deck SF, gunite shell yards and rebar, gallons, interior and liner SF, excavation, lot coverage and a concrete price, all updating as you draw.
@@ -115,10 +128,9 @@ Every sheet carries the same title block with the client, address, pool size, de
 
 ### Next up
 
-1. **3D view.** See the pool, deck and parts in 3D from the same drawing, once the 2D construction set and takeoff are fully trusted.
-2. **Proposal from the same file.** A one-sheet customer proposal with the 3D picture, the layout, the options and the price, updated as the design changes.
+1. **Proposal from the same file.** A one-sheet customer proposal with the 3D picture, the layout, the options and the price, updated as the design changes.
 
-The spec and equipment sheet (LP-107) shipped in 0.1.93, grading and drainage in 0.1.106, adding your own sheets in 0.1.111, the gunite sheet pack in 0.1.114, existing decks and built-in dig sheets in 0.1.116, polar snapping in 0.1.119, corner steps, acrylic steps and ladders in 0.1.125, dig sheet fixes for sport bottoms and short hoppers in 0.1.126, staking points in 0.1.130, coping on the pool in 0.1.135, pool fittings on the drawing in 0.1.141, the unsaved-changes question in 0.1.146, liner replacement mode in 0.1.149, the aerial backdrop in 0.1.153, the quick tour and help pages in 0.1.156, and diving boards, slides, water features, covers and pad equipment in 0.1.159.
+The spec and equipment sheet (LP-107) shipped in 0.1.93, grading and drainage in 0.1.106, adding your own sheets in 0.1.111, the gunite sheet pack in 0.1.114, existing decks and built-in dig sheets in 0.1.116, polar snapping in 0.1.119, corner steps, acrylic steps and ladders in 0.1.125, dig sheet fixes for sport bottoms and short hoppers in 0.1.126, staking points in 0.1.130, coping on the pool in 0.1.135, pool fittings on the drawing in 0.1.141, the unsaved-changes question in 0.1.146, liner replacement mode in 0.1.149, the aerial backdrop in 0.1.153, the quick tour and help pages in 0.1.156, diving boards, slides, water features, covers and pad equipment in 0.1.159, and the 3D view (still a work in progress) in 0.1.163.
 
 ### Later
 
