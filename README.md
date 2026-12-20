@@ -26,11 +26,11 @@ In December 2026 Poolcraft got a complete redesign to look and work like profess
 
 What changed:
 
-- **Menu bar and tool rail.** File, Edit, View, Draw, Annotate, Sheets and Help menus, plus an icon tool rail where every tool has a one-key shortcut.
+- **Menu bar and tool rail.** File, Edit, View, Draw, Annotate, Sheets and Help menus, plus an icon tool rail where every tool has a one-key shortcut. The rail shows its buttons two across, so every tool fits without scrolling (new in 0.1.171).
 - **Options bar.** The selected object's length, width, corner radius and rotation, with Move, Rotate 90°, Mirror and Duplicate.
 - **Drafting canvas.** CAD-style linework, hatched deck, rulers in feet, a heavier grid line every 20 ft, and grips to resize and reshape.
 - **Zoom and pan.** Mouse-wheel zoom at the cursor, Space+drag or middle-drag to pan, and zoom to fit.
-- **Side dock.** Properties, Project, Survey and Takeoff tabs, with a Layers list where each kind of object can be hidden or locked.
+- **Side dock.** Properties, Project, Survey, Takeoff and Models tabs, with a Layers list where each kind of object can be hidden or locked.
 - **Status bar.** Cursor X and Y, Snap, Grid, Object snap, Ortho and North toggles, grid size and sheet scale.
 - **Sheet tabs.** Flip between the drawing and each print sheet along the bottom, like CAD layout tabs.
 - **Start screen.** New design, Open, the example design, recent designs and what's new.
@@ -47,7 +47,7 @@ What changed:
 - Rectangle and freeform pools with curved sides and rounded corners, spas, steps, benches and tanning ledges. Steps, benches and ledges follow rounded pool corners.
 - **Steps, ladders and rails** (new in 0.1.125): straight, diagonal and radius corner steps in either shallow corner, acrylic drop-in steps for vinyl pools (4', 6' and 8' straight, 6' and 8' French curve, or a 90° corner), and a Ladder / rail tool for ladders, an in-wall ladder (vinyl), handrails and grab rails.
 - Concrete deck and wood deck, plus existing decks that print dashed and stay out of the concrete takeoff (new in 0.1.116), house, equipment pad and property line (drawn, or entered by bearing and distance from a survey).
-- **Aerial backdrop** (new in 0.1.153): draw the pool over an aerial photo, drone shot or survey picture. Import it, then pick two points and type the real distance to put it at true scale. For an Indiana job, type the address and Poolcraft brings in the state's aerial photo of the lot at true scale, with the county parcel line marked for reference only, not as a survey. It shows on screen only, unless you tick it to print in light gray on LP-101.
+- **Aerial backdrop** (new in 0.1.153): draw the pool over an aerial photo, drone shot or survey picture. Import it, then pick two points and type the real distance to put it at true scale. For an Indiana job, type the address and Poolcraft brings in the state's aerial photo of the lot at true scale, with the county parcel line marked for reference only, not as a survey. It shows on screen only, unless you tick it to print in light gray on LP-101. The backdrop lives in the **Survey** tab, under Property (moved there in 0.1.171), and Y still opens it.
 - Fences with gates, gas, electric, water, sewer and septic lines, easements and setback lines, and plain lines.
 - **What is it:** turn any outline or line into a pool, deck, house, pad, fence, utility line and more without drawing it again.
 - **Coping on the pool** (new in 0.1.135): pick THREE·SIXTY·FIVE, poured, stone or paver, precast or brick coping, with its width, overhang and piece length. It draws around the pool with its pieces or joints and prints on LP-101. THREE·SIXTY·FIVE works on vinyl and fiberglass, is the fiberglass default, and draws 2" wide (new in 0.1.138).
@@ -87,7 +87,7 @@ New in 0.1.149. **File > New liner replacement…**, or **Liner replacement** on
 
 ### 3D view (work in progress)
 
-New in 0.1.163, and still a work in progress: some sizes are stand-ins, and trees, plants and furniture are still to come.
+New in 0.1.163, and still a work in progress: some sizes are stand-ins.
 
 - The **3D** tab next to **Model** (or **View > 3D view**) builds the job in 3D straight from the drawing, so it always matches the plan: pool walls and floor from your depths, steps, coping, decks, the house, the equipment pad, fences, rails, boards, slides, covers and fittings, all set in lawn.
 - Drag to turn, right-drag to slide, wheel to zoom. **3D**, **Top**, **Front**, **Side** and **Steps** jump to those angles, **Water** shows or hides the water, and **Save picture…** saves the view as a PNG. Hiding a layer hides it in 3D too.
@@ -97,6 +97,17 @@ New in 0.1.163, and still a work in progress: some sizes are stand-ins, and tree
 ![The 3D tab in the Poolcraft window, dark theme, with the sample project's 18 × 36 vinyl pool, steps, handrail, deck and lawn](images/3d-view.jpg)
 
 ![A photo render of the sample project: rippled blue water, broom-finish deck and poured coping, the handrail by the house, lawn and a blue sky](images/3d-photo-render.jpg)
+
+### Models tab: trees, plants and furniture
+
+New in 0.1.196.
+
+- The **Models** tab in the side dock holds 30 models in 8 groups: trees, shrubs and plants, rocks, patio furniture, shade (an umbrella and a pergola), fire pits, outdoor kitchens and lights. Search by name, then drag one onto the drawing, or click it and click where it goes.
+- Models show as plan symbols on the drawing, on their own layer, and as the real thing in the 3D view and photo renders. Trees grow their own branches. Move, turn, resize and duplicate them like any box, and set a height in Properties.
+- **Import model…** brings in your own models: `.glb`, `.gltf`, `.obj`, `.fbx` and `.dae`. From SketchUp, export as Collada (`.dae`) or glTF. Poolcraft asks what units the model was drawn in, and keeps it inside the `.poolcraft` file.
+- The sample project now has its pergola over the patio, a table, loungers and a few trees.
+
+![The 3D tab in the Poolcraft window, dark theme, with trees, a patio umbrella and a lounger placed from the Models tab, which is open on the right](images/3d-models-tab.jpg)
 
 ### Live takeoff
 
@@ -130,7 +141,7 @@ Every sheet carries the same title block with the client, address, pool size, de
 
 1. **Proposal from the same file.** A one-sheet customer proposal with the 3D picture, the layout, the options and the price, updated as the design changes.
 
-The spec and equipment sheet (LP-107) shipped in 0.1.93, grading and drainage in 0.1.106, adding your own sheets in 0.1.111, the gunite sheet pack in 0.1.114, existing decks and built-in dig sheets in 0.1.116, polar snapping in 0.1.119, corner steps, acrylic steps and ladders in 0.1.125, dig sheet fixes for sport bottoms and short hoppers in 0.1.126, staking points in 0.1.130, coping on the pool in 0.1.135, pool fittings on the drawing in 0.1.141, the unsaved-changes question in 0.1.146, liner replacement mode in 0.1.149, the aerial backdrop in 0.1.153, the quick tour and help pages in 0.1.156, diving boards, slides, water features, covers and pad equipment in 0.1.159, the 3D view (still a work in progress) in 0.1.163, and photo renders in 0.1.191.
+The spec and equipment sheet (LP-107) shipped in 0.1.93, grading and drainage in 0.1.106, adding your own sheets in 0.1.111, the gunite sheet pack in 0.1.114, existing decks and built-in dig sheets in 0.1.116, polar snapping in 0.1.119, corner steps, acrylic steps and ladders in 0.1.125, dig sheet fixes for sport bottoms and short hoppers in 0.1.126, staking points in 0.1.130, coping on the pool in 0.1.135, pool fittings on the drawing in 0.1.141, the unsaved-changes question in 0.1.146, liner replacement mode in 0.1.149, the aerial backdrop in 0.1.153, the quick tour and help pages in 0.1.156, diving boards, slides, water features, covers and pad equipment in 0.1.159, the 3D view (still a work in progress) in 0.1.163, the two-column tool rail with the backdrop in the Survey tab in 0.1.171, photo renders in 0.1.191, and the Models tab with your own model imports in 0.1.196.
 
 ### Later
 
