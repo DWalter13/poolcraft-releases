@@ -40,6 +40,10 @@ What changed:
 
 ![Poolcraft in the light theme with a River Pools D36 fiberglass model placed in the example design](images/after-light-fiberglass.png)
 
+## Project files to open
+
+**[Twelve finished designs](project-files/README.md)** you can download, open in Poolcraft and change: vinyl, gunite and fiberglass pools, a liner replacement, raised walls with sheer descents and a full backyard. Each one has a picture.
+
 ## What Poolcraft does
 
 ### Draw

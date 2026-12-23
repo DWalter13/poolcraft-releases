@@ -1,0 +1,1218 @@
+{
+  "format": "poolcraft.design",
+  "version": 24,
+  "savedAt": "2026-12-23T19:00:00.000Z",
+  "design": {
+    "shellThicknessIn": 6,
+    "shellThicknessFt": 0.5,
+    "shellWastePercent": 5,
+    "deckThicknessIn": 4,
+    "deckWastePercent": 5,
+    "excavationOverdigFt": 1,
+    "concretePricePerSf": null,
+    "constructionType": "gunite",
+    "jobType": "new",
+    "vinyl": {
+      "bottomType": "hopper",
+      "wallHeightIn": 42,
+      "shallowDepthFt": 3.5,
+      "deepDepthFt": 8,
+      "breakDistanceFt": 20,
+      "hopperLengthFt": 8,
+      "hopperWidthFt": 12,
+      "flatFloorLengthFt": 8,
+      "sideSlopeRunFt": 4,
+      "footerWidthIn": 12,
+      "footerDepthIn": 6,
+      "footerWastePercent": 5,
+      "groutThicknessIn": 2,
+      "groutWastePercent": 5
+    },
+    "fiberglass": {
+      "modelName": "",
+      "lengthFt": 40,
+      "widthFt": 20,
+      "maxDepthFt": 8,
+      "manufacturerGallons": 0,
+      "gravelThicknessIn": 6,
+      "gravelTonsPerCy": 1.35
+    },
+    "structureCoverageIncludes": {
+      "house": true,
+      "pool": true,
+      "spa": true,
+      "deck": false
+    },
+    "showNorthArrow": true,
+    "concreteWidths": false,
+    "siteLines": [
+      {
+        "id": "fence-1",
+        "kind": "fence",
+        "heightFt": 5,
+        "fenceType": "aluminum",
+        "points": [
+          {
+            "x": -12,
+            "y": 52
+          },
+          {
+            "x": -32,
+            "y": 52
+          },
+          {
+            "x": -32,
+            "y": -26
+          },
+          {
+            "x": 62,
+            "y": -26
+          },
+          {
+            "x": 62,
+            "y": 62
+          },
+          {
+            "x": 50,
+            "y": 62
+          }
+        ],
+        "gates": [
+          {
+            "id": "gate-1",
+            "atFt": 8,
+            "widthFt": 4
+          }
+        ]
+      }
+    ],
+    "dimensions": [],
+    "annotations": [],
+    "grading": {
+      "deckArrows": false
+    },
+    "finishes": {
+      "plaster": "pebble-gray",
+      "waterlineTile": "tanStone",
+      "deckColor": "lightGray"
+    },
+    "titleBlock": {
+      "clientName": "",
+      "clientAddress": "",
+      "projectName": "18 x 36 pool with stone wall",
+      "date": "2026-12-23",
+      "scale": "Fit to sheet",
+      "sheetId": "LP-101",
+      "revision": "1",
+      "constructionType": "gunite"
+    },
+    "printSettings": {
+      "plumbing": {
+        "fixtures": [
+          {
+            "id": "plumb-r-1",
+            "kind": "return",
+            "label": "R-1",
+            "position": {
+              "x": 13,
+              "y": 18
+            },
+            "pipeSizeIn": 2
+          },
+          {
+            "id": "plumb-lt-1",
+            "kind": "light",
+            "label": "LT-1",
+            "position": {
+              "x": 18.5,
+              "y": 18
+            },
+            "pipeSizeIn": 1
+          },
+          {
+            "id": "plumb-sk-1",
+            "kind": "skimmer",
+            "label": "SK-1",
+            "position": {
+              "x": 24,
+              "y": 18
+            },
+            "pipeSizeIn": 2
+          },
+          {
+            "id": "plumb-r-2",
+            "kind": "return",
+            "label": "R-2",
+            "position": {
+              "x": 31,
+              "y": 18
+            },
+            "pipeSizeIn": 2
+          },
+          {
+            "id": "plumb-r-3",
+            "kind": "return",
+            "label": "R-3",
+            "position": {
+              "x": 28,
+              "y": 0
+            },
+            "pipeSizeIn": 2
+          },
+          {
+            "id": "plumb-md-1",
+            "kind": "mainDrain",
+            "label": "MD-1",
+            "position": {
+              "x": 29,
+              "y": 5.5
+            },
+            "pipeSizeIn": 2
+          },
+          {
+            "id": "plumb-md-2",
+            "kind": "mainDrain",
+            "label": "MD-2",
+            "position": {
+              "x": 29,
+              "y": 12.5
+            },
+            "pipeSizeIn": 2
+          },
+          {
+            "id": "plumb-eq-pad",
+            "kind": "equipmentPad",
+            "label": "EQ PAD",
+            "position": {
+              "x": 55,
+              "y": 57
+            },
+            "pipeSizeIn": 1
+          }
+        ],
+        "hasAutomaticPoolCover": false
+      }
+    },
+    "shapes": [
+      {
+        "id": "house-1",
+        "kind": "house",
+        "label": "House",
+        "points": [
+          {
+            "x": -12,
+            "y": 42
+          },
+          {
+            "x": 50,
+            "y": 42
+          },
+          {
+            "x": 50,
+            "y": 68
+          },
+          {
+            "x": -12,
+            "y": 68
+          }
+        ],
+        "house": {
+          "openings": [
+            {
+              "id": "o1",
+              "kind": "slidingDoor",
+              "side": 0,
+              "at": 0.42,
+              "level": 1
+            },
+            {
+              "id": "o2",
+              "kind": "doubleWindow",
+              "side": 0,
+              "at": 0.16,
+              "level": 1
+            },
+            {
+              "id": "o3",
+              "kind": "window",
+              "side": 0,
+              "at": 0.62,
+              "level": 1
+            },
+            {
+              "id": "o4",
+              "kind": "doubleWindow",
+              "side": 0,
+              "at": 0.84,
+              "level": 1
+            },
+            {
+              "id": "o5",
+              "kind": "garageDoor",
+              "side": 2,
+              "at": 0.17,
+              "level": 1
+            },
+            {
+              "id": "o6",
+              "kind": "entryDoor",
+              "side": 2,
+              "at": 0.5,
+              "level": 1
+            },
+            {
+              "id": "o7",
+              "kind": "doubleWindow",
+              "side": 2,
+              "at": 0.75,
+              "level": 1
+            },
+            {
+              "id": "o8",
+              "kind": "window",
+              "side": 3,
+              "at": 0.5,
+              "level": 1
+            }
+          ]
+        }
+      },
+      {
+        "id": "patio-1",
+        "kind": "deck",
+        "label": "Existing patio",
+        "points": [
+          {
+            "x": 4,
+            "y": 34
+          },
+          {
+            "x": 26,
+            "y": 34
+          },
+          {
+            "x": 26,
+            "y": 42
+          },
+          {
+            "x": 4,
+            "y": 42
+          }
+        ],
+        "existing": true,
+        "followsPool": false
+      },
+      {
+        "id": "deck-1",
+        "kind": "deck",
+        "points": [
+          {
+            "x": -8,
+            "y": -1
+          },
+          {
+            "x": 46,
+            "y": -1
+          },
+          {
+            "x": 46,
+            "y": 34
+          },
+          {
+            "x": -8,
+            "y": 34
+          }
+        ],
+        "deckOffsetFt": {
+          "topFt": 1,
+          "rightFt": 10,
+          "bottomFt": 16,
+          "leftFt": 8
+        }
+      },
+      {
+        "id": "pool-1",
+        "kind": "pool",
+        "points": [
+          {
+            "x": 0,
+            "y": 0
+          },
+          {
+            "x": 36,
+            "y": 0
+          },
+          {
+            "x": 36,
+            "y": 18
+          },
+          {
+            "x": 0,
+            "y": 18
+          }
+        ],
+        "poolPreset": "rectangle",
+        "cornerRadiusFt": 0,
+        "rotationDeg": 0,
+        "depthFt": 4.5,
+        "coping": {
+          "type": "stone",
+          "stone": "bluestone"
+        }
+      },
+      {
+        "id": "ledge",
+        "kind": "tanningLedge",
+        "points": [
+          {
+            "x": 0,
+            "y": 0
+          },
+          {
+            "x": 7,
+            "y": 0
+          },
+          {
+            "x": 7,
+            "y": 18
+          },
+          {
+            "x": 0,
+            "y": 18
+          }
+        ],
+        "treadCount": 1,
+        "riserHeightFt": 1,
+        "treadDepthFt": 7,
+        "widthFt": 18,
+        "label": ""
+      },
+      {
+        "id": "steps-1",
+        "kind": "steps",
+        "points": [
+          {
+            "x": 7,
+            "y": 0
+          },
+          {
+            "x": 10.5,
+            "y": 0
+          },
+          {
+            "x": 10.5,
+            "y": 18
+          },
+          {
+            "x": 7,
+            "y": 18
+          }
+        ],
+        "treadCount": 3,
+        "treadDepthFt": 1.1666666666666667,
+        "riserHeightFt": 0.8333333333333334,
+        "widthFt": 18,
+        "label": "Steps"
+      },
+      {
+        "id": "wall-1",
+        "kind": "raisedWall",
+        "points": [
+          {
+            "x": 14,
+            "y": 0
+          },
+          {
+            "x": 22,
+            "y": 0
+          },
+          {
+            "x": 22,
+            "y": -1.33
+          },
+          {
+            "x": 14,
+            "y": -1.33
+          }
+        ],
+        "wall": {
+          "face": "ledgeGray",
+          "poolId": "pool-1",
+          "at": {
+            "x": 18,
+            "y": 0
+          },
+          "lengthFt": 8
+        }
+      },
+      {
+        "id": "sd-0",
+        "kind": "waterFeature",
+        "partType": "sheerDescent",
+        "points": [
+          {
+            "x": 15,
+            "y": -1
+          },
+          {
+            "x": 16,
+            "y": -1
+          },
+          {
+            "x": 16,
+            "y": 1.5
+          },
+          {
+            "x": 15,
+            "y": 1.5
+          }
+        ],
+        "widthFt": 1
+      },
+      {
+        "id": "sd-1",
+        "kind": "waterFeature",
+        "partType": "sheerDescent",
+        "points": [
+          {
+            "x": 17,
+            "y": -1
+          },
+          {
+            "x": 19,
+            "y": -1
+          },
+          {
+            "x": 19,
+            "y": 1.5
+          },
+          {
+            "x": 17,
+            "y": 1.5
+          }
+        ],
+        "widthFt": 2
+      },
+      {
+        "id": "sd-2",
+        "kind": "waterFeature",
+        "partType": "sheerDescent",
+        "points": [
+          {
+            "x": 20,
+            "y": -1
+          },
+          {
+            "x": 21,
+            "y": -1
+          },
+          {
+            "x": 21,
+            "y": 1.5
+          },
+          {
+            "x": 20,
+            "y": 1.5
+          }
+        ],
+        "widthFt": 1
+      },
+      {
+        "id": "pad-1",
+        "kind": "equipmentPad",
+        "label": "Equip. pad",
+        "points": [
+          {
+            "x": 51,
+            "y": 55
+          },
+          {
+            "x": 59,
+            "y": 55
+          },
+          {
+            "x": 59,
+            "y": 59
+          },
+          {
+            "x": 51,
+            "y": 59
+          }
+        ],
+        "rotationDeg": 0
+      },
+      {
+        "id": "p-1",
+        "kind": "padEquipment",
+        "partType": "pump",
+        "points": [
+          {
+            "x": 51.6,
+            "y": 56.5
+          },
+          {
+            "x": 53.6,
+            "y": 56.5
+          },
+          {
+            "x": 53.6,
+            "y": 57.5
+          },
+          {
+            "x": 51.6,
+            "y": 57.5
+          }
+        ]
+      },
+      {
+        "id": "p-2",
+        "kind": "padEquipment",
+        "partType": "filter",
+        "points": [
+          {
+            "x": 53.8,
+            "y": 56
+          },
+          {
+            "x": 55.8,
+            "y": 56
+          },
+          {
+            "x": 55.8,
+            "y": 58
+          },
+          {
+            "x": 53.8,
+            "y": 58
+          }
+        ]
+      },
+      {
+        "id": "p-3",
+        "kind": "padEquipment",
+        "partType": "heater",
+        "points": [
+          {
+            "x": 55.925,
+            "y": 56
+          },
+          {
+            "x": 58.675,
+            "y": 56
+          },
+          {
+            "x": 58.675,
+            "y": 58
+          },
+          {
+            "x": 55.925,
+            "y": 58
+          }
+        ]
+      },
+      {
+        "id": "m-24",
+        "kind": "model",
+        "modelId": "gear-ledge-lounger",
+        "points": [
+          {
+            "x": 6.52,
+            "y": 6.46
+          },
+          {
+            "x": 0.68,
+            "y": 6.46
+          },
+          {
+            "x": 0.68,
+            "y": 4.54
+          },
+          {
+            "x": 6.52,
+            "y": 4.54
+          }
+        ],
+        "rotationDeg": 180
+      },
+      {
+        "id": "m-25",
+        "kind": "model",
+        "modelId": "gear-ledge-lounger",
+        "points": [
+          {
+            "x": 6.52,
+            "y": 13.46
+          },
+          {
+            "x": 0.68,
+            "y": 13.46
+          },
+          {
+            "x": 0.68,
+            "y": 11.54
+          },
+          {
+            "x": 6.52,
+            "y": 11.54
+          }
+        ],
+        "rotationDeg": 180
+      },
+      {
+        "id": "m-26",
+        "kind": "model",
+        "modelId": "furn-lounger-pair",
+        "points": [
+          {
+            "x": 5,
+            "y": 20.75
+          },
+          {
+            "x": 5,
+            "y": 27.25
+          },
+          {
+            "x": -2,
+            "y": 27.25
+          },
+          {
+            "x": -2,
+            "y": 20.75
+          }
+        ],
+        "rotationDeg": 90
+      },
+      {
+        "id": "m-27",
+        "kind": "model",
+        "modelId": "furn-lounger-pair",
+        "points": [
+          {
+            "x": 14,
+            "y": 20.75
+          },
+          {
+            "x": 14,
+            "y": 27.25
+          },
+          {
+            "x": 7,
+            "y": 27.25
+          },
+          {
+            "x": 7,
+            "y": 20.75
+          }
+        ],
+        "rotationDeg": 90
+      },
+      {
+        "id": "m-28",
+        "kind": "model",
+        "modelId": "shade-umbrella",
+        "points": [
+          {
+            "x": 1.5,
+            "y": 22
+          },
+          {
+            "x": 10.5,
+            "y": 22
+          },
+          {
+            "x": 10.5,
+            "y": 31
+          },
+          {
+            "x": 1.5,
+            "y": 31
+          }
+        ]
+      },
+      {
+        "id": "m-29",
+        "kind": "model",
+        "modelId": "furn-dining",
+        "points": [
+          {
+            "x": 35.8,
+            "y": 24.3
+          },
+          {
+            "x": 43.2,
+            "y": 24.3
+          },
+          {
+            "x": 43.2,
+            "y": 31.7
+          },
+          {
+            "x": 35.8,
+            "y": 31.7
+          }
+        ]
+      },
+      {
+        "id": "m-30",
+        "kind": "model",
+        "modelId": "plant-pot-palm",
+        "points": [
+          {
+            "x": -7.2,
+            "y": 0.1
+          },
+          {
+            "x": -3.8,
+            "y": 0.1
+          },
+          {
+            "x": -3.8,
+            "y": 3.5
+          },
+          {
+            "x": -7.2,
+            "y": 3.5
+          }
+        ]
+      },
+      {
+        "id": "m-31",
+        "kind": "model",
+        "modelId": "plant-pot-box",
+        "points": [
+          {
+            "x": 43,
+            "y": 0.2
+          },
+          {
+            "x": 45,
+            "y": 0.2
+          },
+          {
+            "x": 45,
+            "y": 2.2
+          },
+          {
+            "x": 43,
+            "y": 2.2
+          }
+        ]
+      },
+      {
+        "id": "m-32",
+        "kind": "model",
+        "modelId": "plant-pot-box",
+        "points": [
+          {
+            "x": 43,
+            "y": 31
+          },
+          {
+            "x": 45,
+            "y": 31
+          },
+          {
+            "x": 45,
+            "y": 33
+          },
+          {
+            "x": 43,
+            "y": 33
+          }
+        ]
+      },
+      {
+        "id": "m-33",
+        "kind": "model",
+        "modelId": "plant-pot-box",
+        "points": [
+          {
+            "x": -7,
+            "y": 31
+          },
+          {
+            "x": -5,
+            "y": 31
+          },
+          {
+            "x": -5,
+            "y": 33
+          },
+          {
+            "x": -7,
+            "y": 33
+          }
+        ]
+      },
+      {
+        "id": "m-34",
+        "kind": "model",
+        "modelId": "plant-grass",
+        "points": [
+          {
+            "x": 9.5,
+            "y": -7.5
+          },
+          {
+            "x": 12.5,
+            "y": -7.5
+          },
+          {
+            "x": 12.5,
+            "y": -4.5
+          },
+          {
+            "x": 9.5,
+            "y": -4.5
+          }
+        ]
+      },
+      {
+        "id": "m-35",
+        "kind": "model",
+        "modelId": "plant-grass",
+        "points": [
+          {
+            "x": 23.5,
+            "y": -7.5
+          },
+          {
+            "x": 26.5,
+            "y": -7.5
+          },
+          {
+            "x": 26.5,
+            "y": -4.5
+          },
+          {
+            "x": 23.5,
+            "y": -4.5
+          }
+        ]
+      },
+      {
+        "id": "m-36",
+        "kind": "model",
+        "modelId": "plant-hydrangea",
+        "points": [
+          {
+            "x": 5.5,
+            "y": -8
+          },
+          {
+            "x": 9.5,
+            "y": -8
+          },
+          {
+            "x": 9.5,
+            "y": -4
+          },
+          {
+            "x": 5.5,
+            "y": -4
+          }
+        ]
+      },
+      {
+        "id": "m-37",
+        "kind": "model",
+        "modelId": "plant-hydrangea",
+        "points": [
+          {
+            "x": 25.5,
+            "y": -8
+          },
+          {
+            "x": 29.5,
+            "y": -8
+          },
+          {
+            "x": 29.5,
+            "y": -4
+          },
+          {
+            "x": 25.5,
+            "y": -4
+          }
+        ]
+      },
+      {
+        "id": "m-38",
+        "kind": "model",
+        "modelId": "shrub-boxwood",
+        "points": [
+          {
+            "x": 2.3,
+            "y": -7.3
+          },
+          {
+            "x": 5.3,
+            "y": -7.3
+          },
+          {
+            "x": 5.3,
+            "y": -4.3
+          },
+          {
+            "x": 2.3,
+            "y": -4.3
+          }
+        ]
+      },
+      {
+        "id": "m-39",
+        "kind": "model",
+        "modelId": "shrub-boxwood",
+        "points": [
+          {
+            "x": 30.7,
+            "y": -7.3
+          },
+          {
+            "x": 33.7,
+            "y": -7.3
+          },
+          {
+            "x": 33.7,
+            "y": -4.3
+          },
+          {
+            "x": 30.7,
+            "y": -4.3
+          }
+        ]
+      },
+      {
+        "id": "m-40",
+        "kind": "model",
+        "modelId": "tree-oak",
+        "points": [
+          {
+            "x": 42,
+            "y": -20.5
+          },
+          {
+            "x": 60,
+            "y": -20.5
+          },
+          {
+            "x": 60,
+            "y": -2.5
+          },
+          {
+            "x": 42,
+            "y": -2.5
+          }
+        ]
+      },
+      {
+        "id": "m-41",
+        "kind": "model",
+        "modelId": "tree-ash",
+        "points": [
+          {
+            "x": -29,
+            "y": -19
+          },
+          {
+            "x": -13,
+            "y": -19
+          },
+          {
+            "x": -13,
+            "y": -3
+          },
+          {
+            "x": -29,
+            "y": -3
+          }
+        ]
+      },
+      {
+        "id": "m-42",
+        "kind": "model",
+        "modelId": "tree-flowering",
+        "points": [
+          {
+            "x": -27,
+            "y": 21
+          },
+          {
+            "x": -15,
+            "y": 21
+          },
+          {
+            "x": -15,
+            "y": 33
+          },
+          {
+            "x": -27,
+            "y": 33
+          }
+        ]
+      },
+      {
+        "id": "m-43",
+        "kind": "model",
+        "modelId": "plant-screen",
+        "points": [
+          {
+            "x": -21.5,
+            "y": -25.35
+          },
+          {
+            "x": -6.5,
+            "y": -25.35
+          },
+          {
+            "x": -6.5,
+            "y": -21.85
+          },
+          {
+            "x": -21.5,
+            "y": -21.85
+          }
+        ]
+      },
+      {
+        "id": "m-44",
+        "kind": "model",
+        "modelId": "plant-screen",
+        "points": [
+          {
+            "x": -5.5,
+            "y": -25.35
+          },
+          {
+            "x": 9.5,
+            "y": -25.35
+          },
+          {
+            "x": 9.5,
+            "y": -21.85
+          },
+          {
+            "x": -5.5,
+            "y": -21.85
+          }
+        ]
+      },
+      {
+        "id": "m-45",
+        "kind": "model",
+        "modelId": "plant-screen",
+        "points": [
+          {
+            "x": 10.5,
+            "y": -25.35
+          },
+          {
+            "x": 25.5,
+            "y": -25.35
+          },
+          {
+            "x": 25.5,
+            "y": -21.85
+          },
+          {
+            "x": 10.5,
+            "y": -21.85
+          }
+        ]
+      },
+      {
+        "id": "m-46",
+        "kind": "model",
+        "modelId": "tree-pine",
+        "points": [
+          {
+            "x": 67,
+            "y": -41
+          },
+          {
+            "x": 81,
+            "y": -41
+          },
+          {
+            "x": 81,
+            "y": -27
+          },
+          {
+            "x": 67,
+            "y": -27
+          }
+        ]
+      },
+      {
+        "id": "m-47",
+        "kind": "model",
+        "modelId": "tree-pine",
+        "points": [
+          {
+            "x": -51,
+            "y": -37
+          },
+          {
+            "x": -37,
+            "y": -37
+          },
+          {
+            "x": -37,
+            "y": -23
+          },
+          {
+            "x": -51,
+            "y": -23
+          }
+        ]
+      },
+      {
+        "id": "m-48",
+        "kind": "model",
+        "modelId": "tree-oak",
+        "points": [
+          {
+            "x": 1,
+            "y": -55
+          },
+          {
+            "x": 23,
+            "y": -55
+          },
+          {
+            "x": 23,
+            "y": -33
+          },
+          {
+            "x": 1,
+            "y": -33
+          }
+        ]
+      },
+      {
+        "id": "m-49",
+        "kind": "model",
+        "modelId": "bed-flowers",
+        "points": [
+          {
+            "x": 56,
+            "y": -1
+          },
+          {
+            "x": 56,
+            "y": 13
+          },
+          {
+            "x": 51,
+            "y": 13
+          },
+          {
+            "x": 51,
+            "y": -1
+          }
+        ],
+        "rotationDeg": 90
+      }
+    ]
+  }
+}

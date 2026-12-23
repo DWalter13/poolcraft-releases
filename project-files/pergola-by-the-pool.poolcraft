@@ -1,0 +1,647 @@
+{
+  "format": "poolcraft.design",
+  "version": 24,
+  "savedAt": "2026-12-23T15:00:00.000Z",
+  "design": {
+    "shellThicknessIn": 6,
+    "shellThicknessFt": 0.5,
+    "shellWastePercent": 5,
+    "deckThicknessIn": 4,
+    "deckWastePercent": 5,
+    "excavationOverdigFt": 1,
+    "concretePricePerSf": null,
+    "constructionType": "vinyl",
+    "jobType": "new",
+    "vinyl": {
+      "bottomType": "hopper",
+      "wallHeightIn": 42,
+      "shallowDepthFt": 3.3333333333333335,
+      "deepDepthFt": 5.25,
+      "breakDistanceFt": 4,
+      "hopperLengthFt": 3.5,
+      "hopperWidthFt": 12,
+      "flatFloorLengthFt": 8,
+      "sideSlopeRunFt": 3,
+      "footerWidthIn": 12,
+      "footerDepthIn": 6,
+      "footerWastePercent": 5,
+      "groutThicknessIn": 2,
+      "groutWastePercent": 5
+    },
+    "fiberglass": {
+      "modelName": "",
+      "lengthFt": 40,
+      "widthFt": 20,
+      "maxDepthFt": 8,
+      "manufacturerGallons": 0,
+      "gravelThicknessIn": 6,
+      "gravelTonsPerCy": 1.35
+    },
+    "structureCoverageIncludes": {
+      "house": true,
+      "pool": true,
+      "spa": true,
+      "deck": false
+    },
+    "showNorthArrow": true,
+    "concreteWidths": true,
+    "gradeMarks": [
+      {
+        "id": "grade-cd-1",
+        "kind": "channelDrain",
+        "points": [
+          {
+            "x": 0,
+            "y": 0
+          },
+          {
+            "x": 34,
+            "y": 0
+          }
+        ]
+      }
+    ],
+    "titleBlock": {
+      "clientName": "Sample project",
+      "clientAddress": "",
+      "projectName": "18 × 36 vinyl, automatic cover",
+      "date": "2026-12-11",
+      "scale": "Fit to sheet",
+      "sheetId": "LP-101",
+      "revision": "1",
+      "constructionType": "vinyl"
+    },
+    "dimensions": [
+      {
+        "id": "dim-pool-length",
+        "a": {
+          "x": 25,
+          "y": 5
+        },
+        "b": {
+          "x": 25,
+          "y": 41
+        },
+        "offsetFt": -3
+      },
+      {
+        "id": "dim-pool-width",
+        "a": {
+          "x": 7,
+          "y": 41
+        },
+        "b": {
+          "x": 25,
+          "y": 41
+        },
+        "offsetFt": 3
+      }
+    ],
+    "annotations": [],
+    "shapes": [
+      {
+        "id": "house-1",
+        "kind": "house",
+        "points": [
+          {
+            "x": -18,
+            "y": -48
+          },
+          {
+            "x": 46,
+            "y": -48
+          },
+          {
+            "x": 46,
+            "y": -24
+          },
+          {
+            "x": 26,
+            "y": -24
+          },
+          {
+            "x": 26,
+            "y": -12
+          },
+          {
+            "x": 0,
+            "y": -12
+          },
+          {
+            "x": 0,
+            "y": -24
+          },
+          {
+            "x": -18,
+            "y": -24
+          }
+        ],
+        "label": "House"
+      },
+      {
+        "id": "patio-1",
+        "kind": "deck",
+        "points": [
+          {
+            "x": 0,
+            "y": -12
+          },
+          {
+            "x": 34,
+            "y": -12
+          },
+          {
+            "x": 34,
+            "y": 0
+          },
+          {
+            "x": 0,
+            "y": 0
+          }
+        ],
+        "existing": true,
+        "followsPool": false
+      },
+      {
+        "id": "deck-1",
+        "kind": "deck",
+        "points": [
+          {
+            "x": 0,
+            "y": 0
+          },
+          {
+            "x": 34,
+            "y": 0
+          },
+          {
+            "x": 34,
+            "y": 46
+          },
+          {
+            "x": 0,
+            "y": 46
+          }
+        ],
+        "deckOffsetFt": {
+          "topFt": 5,
+          "rightFt": 9,
+          "bottomFt": 5,
+          "leftFt": 7
+        }
+      },
+      {
+        "id": "pool-1",
+        "kind": "pool",
+        "points": [
+          {
+            "x": 24.5,
+            "y": 5
+          },
+          {
+            "x": 24.69,
+            "y": 5.04
+          },
+          {
+            "x": 24.85,
+            "y": 5.15
+          },
+          {
+            "x": 24.96,
+            "y": 5.31
+          },
+          {
+            "x": 25,
+            "y": 5.5
+          },
+          {
+            "x": 25,
+            "y": 40.5
+          },
+          {
+            "x": 24.96,
+            "y": 40.69
+          },
+          {
+            "x": 24.85,
+            "y": 40.85
+          },
+          {
+            "x": 24.69,
+            "y": 40.96
+          },
+          {
+            "x": 24.5,
+            "y": 41
+          },
+          {
+            "x": 7.5,
+            "y": 41
+          },
+          {
+            "x": 7.31,
+            "y": 40.96
+          },
+          {
+            "x": 7.15,
+            "y": 40.85
+          },
+          {
+            "x": 7.04,
+            "y": 40.69
+          },
+          {
+            "x": 7,
+            "y": 40.5
+          },
+          {
+            "x": 7,
+            "y": 5.5
+          },
+          {
+            "x": 7.04,
+            "y": 5.31
+          },
+          {
+            "x": 7.15,
+            "y": 5.15
+          },
+          {
+            "x": 7.31,
+            "y": 5.04
+          },
+          {
+            "x": 7.5,
+            "y": 5
+          }
+        ],
+        "depthFt": 4.3,
+        "rotationDeg": 90,
+        "cornerRadiusFt": 0.5,
+        "poolPreset": "rectangle",
+        "coping": {
+          "type": "poured"
+        },
+        "cover": {
+          "type": "auto",
+          "mount": "recessed",
+          "track": "under",
+          "end": 1,
+          "boxDepthIn": 24,
+          "motorSide": 1
+        }
+      },
+      {
+        "id": "steps-1",
+        "kind": "steps",
+        "points": [
+          {
+            "x": 7,
+            "y": 5
+          },
+          {
+            "x": 25,
+            "y": 5
+          },
+          {
+            "x": 25,
+            "y": 8.5
+          },
+          {
+            "x": 7,
+            "y": 8.5
+          }
+        ],
+        "treadCount": 3,
+        "treadDepthFt": 1.1666666666666667,
+        "riserHeightFt": 0.9166666666666666,
+        "widthFt": 18,
+        "stepPreset": "fullWidth",
+        "label": "Full-width steps"
+      },
+      {
+        "id": "handrail-1",
+        "kind": "ladder",
+        "ladderType": "handrail",
+        "points": [
+          {
+            "x": 15.75,
+            "y": 3.5
+          },
+          {
+            "x": 16.25,
+            "y": 3.5
+          },
+          {
+            "x": 16.25,
+            "y": 7
+          },
+          {
+            "x": 15.75,
+            "y": 7
+          }
+        ]
+      },
+      {
+        "id": "pad-1",
+        "kind": "equipmentPad",
+        "points": [
+          {
+            "x": -17.5,
+            "y": 41.5
+          },
+          {
+            "x": -13.5,
+            "y": 41.5
+          },
+          {
+            "x": -13.5,
+            "y": 49.5
+          },
+          {
+            "x": -17.5,
+            "y": 49.5
+          }
+        ],
+        "label": "Equip. pad",
+        "rotationDeg": 0
+      },
+      {
+        "id": "pad-eq-1",
+        "kind": "padEquipment",
+        "partType": "pump",
+        "points": [
+          {
+            "x": -15,
+            "y": 41.6
+          },
+          {
+            "x": -15,
+            "y": 43.6
+          },
+          {
+            "x": -16,
+            "y": 43.6
+          },
+          {
+            "x": -16,
+            "y": 41.6
+          }
+        ]
+      },
+      {
+        "id": "pad-eq-2",
+        "kind": "padEquipment",
+        "partType": "filter",
+        "points": [
+          {
+            "x": -14.5,
+            "y": 43.7
+          },
+          {
+            "x": -14.5,
+            "y": 45.7
+          },
+          {
+            "x": -16.5,
+            "y": 45.7
+          },
+          {
+            "x": -16.5,
+            "y": 43.7
+          }
+        ]
+      },
+      {
+        "id": "model-pergola",
+        "kind": "model",
+        "modelId": "shade-pergola",
+        "points": [
+          {
+            "x": 11,
+            "y": -11.95
+          },
+          {
+            "x": 23,
+            "y": -11.95
+          },
+          {
+            "x": 23,
+            "y": 0.05
+          },
+          {
+            "x": 11,
+            "y": 0.05
+          }
+        ]
+      },
+      {
+        "id": "model-dining",
+        "kind": "model",
+        "modelId": "furn-dining",
+        "points": [
+          {
+            "x": 13.3,
+            "y": -9.65
+          },
+          {
+            "x": 20.7,
+            "y": -9.65
+          },
+          {
+            "x": 20.7,
+            "y": -2.25
+          },
+          {
+            "x": 13.3,
+            "y": -2.25
+          }
+        ]
+      },
+      {
+        "id": "model-lounger-1",
+        "kind": "model",
+        "modelId": "furn-lounger",
+        "points": [
+          {
+            "x": 27,
+            "y": 12.75
+          },
+          {
+            "x": 33.5,
+            "y": 12.75
+          },
+          {
+            "x": 33.5,
+            "y": 15.25
+          },
+          {
+            "x": 27,
+            "y": 15.25
+          }
+        ]
+      },
+      {
+        "id": "model-lounger-2",
+        "kind": "model",
+        "modelId": "furn-lounger",
+        "points": [
+          {
+            "x": 27,
+            "y": 17.75
+          },
+          {
+            "x": 33.5,
+            "y": 17.75
+          },
+          {
+            "x": 33.5,
+            "y": 20.25
+          },
+          {
+            "x": 27,
+            "y": 20.25
+          }
+        ]
+      },
+      {
+        "id": "model-side-table",
+        "kind": "model",
+        "modelId": "furn-side-table",
+        "points": [
+          {
+            "x": 30.75,
+            "y": 15.75
+          },
+          {
+            "x": 32.25,
+            "y": 15.75
+          },
+          {
+            "x": 32.25,
+            "y": 17.25
+          },
+          {
+            "x": 30.75,
+            "y": 17.25
+          }
+        ]
+      },
+      {
+        "id": "model-tree-1",
+        "kind": "model",
+        "modelId": "tree-oak",
+        "points": [
+          {
+            "x": 45,
+            "y": 21
+          },
+          {
+            "x": 67,
+            "y": 21
+          },
+          {
+            "x": 67,
+            "y": 43
+          },
+          {
+            "x": 45,
+            "y": 43
+          }
+        ]
+      },
+      {
+        "id": "model-tree-2",
+        "kind": "model",
+        "modelId": "tree-pine",
+        "points": [
+          {
+            "x": -21,
+            "y": 11
+          },
+          {
+            "x": -7,
+            "y": 11
+          },
+          {
+            "x": -7,
+            "y": 25
+          },
+          {
+            "x": -21,
+            "y": 25
+          }
+        ]
+      },
+      {
+        "id": "model-shrub-1",
+        "kind": "model",
+        "modelId": "shrub-round",
+        "points": [
+          {
+            "x": -6,
+            "y": -5
+          },
+          {
+            "x": -2,
+            "y": -5
+          },
+          {
+            "x": -2,
+            "y": -1
+          },
+          {
+            "x": -6,
+            "y": -1
+          }
+        ]
+      },
+      {
+        "id": "model-shrub-2",
+        "kind": "model",
+        "modelId": "shrub-round",
+        "points": [
+          {
+            "x": 36,
+            "y": -5
+          },
+          {
+            "x": 40,
+            "y": -5
+          },
+          {
+            "x": 40,
+            "y": -1
+          },
+          {
+            "x": 36,
+            "y": -1
+          }
+        ]
+      },
+      {
+        "id": "model-grass-1",
+        "kind": "model",
+        "modelId": "plant-grass",
+        "points": [
+          {
+            "x": -12.5,
+            "y": 38.5
+          },
+          {
+            "x": -9.5,
+            "y": 38.5
+          },
+          {
+            "x": -9.5,
+            "y": 41.5
+          },
+          {
+            "x": -12.5,
+            "y": 41.5
+          }
+        ]
+      }
+    ]
+  }
+}
