@@ -1,0 +1,766 @@
+{
+  "format": "poolcraft.design",
+  "version": 24,
+  "savedAt": "2026-12-23T15:00:00.000Z",
+  "design": {
+    "shellThicknessIn": 6,
+    "shellThicknessFt": 0.5,
+    "shellWastePercent": 5,
+    "deckThicknessIn": 4,
+    "deckWastePercent": 5,
+    "excavationOverdigFt": 1,
+    "concretePricePerSf": null,
+    "constructionType": "fiberglass",
+    "jobType": "new",
+    "vinyl": {
+      "bottomType": "hopper",
+      "wallHeightIn": 42,
+      "shallowDepthFt": 3.5,
+      "deepDepthFt": 8,
+      "breakDistanceFt": 20,
+      "hopperLengthFt": 8,
+      "hopperWidthFt": 12,
+      "flatFloorLengthFt": 8,
+      "sideSlopeRunFt": 4,
+      "footerWidthIn": 12,
+      "footerDepthIn": 6,
+      "footerWastePercent": 5,
+      "groutThicknessIn": 2,
+      "groutWastePercent": 5
+    },
+    "fiberglass": {
+      "modelName": "",
+      "lengthFt": 36,
+      "widthFt": 16,
+      "maxDepthFt": 6.17,
+      "manufacturerGallons": 13900,
+      "gravelThicknessIn": 6,
+      "gravelTonsPerCy": 1.35
+    },
+    "structureCoverageIncludes": {
+      "house": true,
+      "pool": true,
+      "spa": true,
+      "deck": false
+    },
+    "showNorthArrow": true,
+    "concreteWidths": true,
+    "titleBlock": {
+      "clientName": "Sample Client",
+      "clientAddress": "123 Pool Lane, Indianapolis, IN 46204",
+      "projectName": "16 x 36 fiberglass pool",
+      "date": "2026-12-23",
+      "scale": "Fit to sheet",
+      "sheetId": "LP-101",
+      "revision": "1",
+      "constructionType": "fiberglass"
+    },
+    "dimensions": [],
+    "annotations": [
+      {
+        "id": "c1",
+        "text": "Set elevation at door threshold, top of pool",
+        "position": {
+          "x": 40,
+          "y": 54
+        },
+        "textPosition": {
+          "x": 1,
+          "y": 60
+        },
+        "anchorShapeId": "house-1",
+        "anchorU": 0.3870967741935484,
+        "anchorV": 0.8666666666666667
+      },
+      {
+        "id": "c2",
+        "text": "GFCI & light switch at equipment pad",
+        "position": {
+          "x": 91,
+          "y": 52
+        },
+        "textPosition": {
+          "x": 105,
+          "y": 66
+        },
+        "anchorShapeId": "pad-1",
+        "anchorU": 1,
+        "anchorV": 0.5
+      },
+      {
+        "id": "c3",
+        "text": "Tanning ledge, 1'-0\" deep",
+        "position": {
+          "x": 31,
+          "y": 88
+        },
+        "textPosition": {
+          "x": 2,
+          "y": 104
+        }
+      },
+      {
+        "id": "c4",
+        "text": "Deep-end bench",
+        "position": {
+          "x": 62.7,
+          "y": 88
+        },
+        "textPosition": {
+          "x": 84,
+          "y": 104
+        }
+      }
+    ],
+    "shapes": [
+      {
+        "id": "site-1",
+        "kind": "site",
+        "points": [
+          {
+            "x": 0,
+            "y": 0
+          },
+          {
+            "x": 100,
+            "y": 0
+          },
+          {
+            "x": 100,
+            "y": 125
+          },
+          {
+            "x": 0,
+            "y": 125
+          }
+        ],
+        "label": "Property"
+      },
+      {
+        "id": "house-1",
+        "kind": "house",
+        "label": "House",
+        "points": [
+          {
+            "x": 16,
+            "y": 28
+          },
+          {
+            "x": 78,
+            "y": 28
+          },
+          {
+            "x": 78,
+            "y": 58
+          },
+          {
+            "x": 50,
+            "y": 58
+          },
+          {
+            "x": 50,
+            "y": 54
+          },
+          {
+            "x": 16,
+            "y": 54
+          }
+        ]
+      },
+      {
+        "id": "deck-1",
+        "kind": "deck",
+        "points": [
+          {
+            "x": 18.46,
+            "y": 66.42
+          },
+          {
+            "x": 69.54,
+            "y": 66.42
+          },
+          {
+            "x": 69.54,
+            "y": 99.59
+          },
+          {
+            "x": 18.46,
+            "y": 99.59
+          }
+        ],
+        "deckOffsetFt": {
+          "topFt": 10,
+          "rightFt": 6,
+          "bottomFt": 8,
+          "leftFt": 10
+        }
+      },
+      {
+        "id": "pool-1",
+        "kind": "pool",
+        "points": [
+          {
+            "x": 28.46,
+            "y": 77.42
+          },
+          {
+            "x": 28.49,
+            "y": 77.16
+          },
+          {
+            "x": 28.59,
+            "y": 76.92
+          },
+          {
+            "x": 28.75,
+            "y": 76.71
+          },
+          {
+            "x": 28.96,
+            "y": 76.55
+          },
+          {
+            "x": 29.2,
+            "y": 76.45
+          },
+          {
+            "x": 29.46,
+            "y": 76.42
+          },
+          {
+            "x": 62.54,
+            "y": 76.42
+          },
+          {
+            "x": 62.8,
+            "y": 76.45
+          },
+          {
+            "x": 63.04,
+            "y": 76.55
+          },
+          {
+            "x": 63.25,
+            "y": 76.71
+          },
+          {
+            "x": 63.41,
+            "y": 76.91
+          },
+          {
+            "x": 63.51,
+            "y": 77.16
+          },
+          {
+            "x": 63.54,
+            "y": 77.42
+          },
+          {
+            "x": 63.54,
+            "y": 90.59
+          },
+          {
+            "x": 63.51,
+            "y": 90.84
+          },
+          {
+            "x": 63.41,
+            "y": 91.09
+          },
+          {
+            "x": 63.25,
+            "y": 91.29
+          },
+          {
+            "x": 63.04,
+            "y": 91.45
+          },
+          {
+            "x": 62.8,
+            "y": 91.55
+          },
+          {
+            "x": 62.54,
+            "y": 91.59
+          },
+          {
+            "x": 29.46,
+            "y": 91.59
+          },
+          {
+            "x": 29.2,
+            "y": 91.55
+          },
+          {
+            "x": 28.96,
+            "y": 91.45
+          },
+          {
+            "x": 28.75,
+            "y": 91.29
+          },
+          {
+            "x": 28.59,
+            "y": 91.09
+          },
+          {
+            "x": 28.49,
+            "y": 90.84
+          },
+          {
+            "x": 28.46,
+            "y": 90.59
+          }
+        ],
+        "depthFt": 5.2,
+        "cornerRadiusFt": 1,
+        "poolPreset": "rectangle",
+        "coping": {
+          "type": "poured"
+        }
+      },
+      {
+        "kind": "tanningLedge",
+        "points": [
+          {
+            "x": 28.46,
+            "y": 77.42
+          },
+          {
+            "x": 28.49,
+            "y": 77.16
+          },
+          {
+            "x": 28.59,
+            "y": 76.92
+          },
+          {
+            "x": 28.75,
+            "y": 76.71
+          },
+          {
+            "x": 28.96,
+            "y": 76.55
+          },
+          {
+            "x": 29.2,
+            "y": 76.45
+          },
+          {
+            "x": 29.46,
+            "y": 76.42
+          },
+          {
+            "x": 34.96,
+            "y": 76.42
+          },
+          {
+            "x": 34.96,
+            "y": 91.59
+          },
+          {
+            "x": 29.46,
+            "y": 91.59
+          },
+          {
+            "x": 29.2,
+            "y": 91.55
+          },
+          {
+            "x": 28.96,
+            "y": 91.45
+          },
+          {
+            "x": 28.75,
+            "y": 91.29
+          },
+          {
+            "x": 28.59,
+            "y": 91.09
+          },
+          {
+            "x": 28.49,
+            "y": 90.84
+          },
+          {
+            "x": 28.46,
+            "y": 90.59
+          }
+        ],
+        "treadCount": 1,
+        "treadDepthFt": 6.5,
+        "riserHeightFt": 1,
+        "widthFt": 15.17,
+        "label": "",
+        "id": "tanningLedge-2"
+      },
+      {
+        "kind": "steps",
+        "points": [
+          {
+            "x": 34.96,
+            "y": 88.09
+          },
+          {
+            "x": 38.46,
+            "y": 88.09
+          },
+          {
+            "x": 38.46,
+            "y": 91.59
+          },
+          {
+            "x": 34.96,
+            "y": 91.59
+          }
+        ],
+        "treadCount": 3,
+        "treadDepthFt": 1.17,
+        "riserHeightFt": 0.83,
+        "widthFt": 3.5,
+        "stepPreset": "corner",
+        "label": "Steps",
+        "id": "steps-3"
+      },
+      {
+        "kind": "bench",
+        "points": [
+          {
+            "x": 62.04,
+            "y": 76.42
+          },
+          {
+            "x": 62.54,
+            "y": 76.42
+          },
+          {
+            "x": 62.8,
+            "y": 76.45
+          },
+          {
+            "x": 63.04,
+            "y": 76.55
+          },
+          {
+            "x": 63.25,
+            "y": 76.71
+          },
+          {
+            "x": 63.41,
+            "y": 76.91
+          },
+          {
+            "x": 63.51,
+            "y": 77.16
+          },
+          {
+            "x": 63.54,
+            "y": 77.42
+          },
+          {
+            "x": 63.54,
+            "y": 90.59
+          },
+          {
+            "x": 63.51,
+            "y": 90.84
+          },
+          {
+            "x": 63.41,
+            "y": 91.09
+          },
+          {
+            "x": 63.25,
+            "y": 91.29
+          },
+          {
+            "x": 63.04,
+            "y": 91.45
+          },
+          {
+            "x": 62.8,
+            "y": 91.55
+          },
+          {
+            "x": 62.54,
+            "y": 91.59
+          },
+          {
+            "x": 62.04,
+            "y": 91.59
+          }
+        ],
+        "treadCount": 1,
+        "treadDepthFt": 1.5,
+        "riserHeightFt": 2,
+        "widthFt": 15.17,
+        "label": "",
+        "id": "bench-4"
+      },
+      {
+        "id": "pad-1",
+        "kind": "equipmentPad",
+        "points": [
+          {
+            "x": 80,
+            "y": 50
+          },
+          {
+            "x": 91,
+            "y": 50
+          },
+          {
+            "x": 91,
+            "y": 54
+          },
+          {
+            "x": 80,
+            "y": 54
+          }
+        ],
+        "label": "Equip. pad",
+        "rotationDeg": 0
+      },
+      {
+        "id": "pad-eq-1",
+        "kind": "padEquipment",
+        "partType": "pump",
+        "points": [
+          {
+            "x": 80.5,
+            "y": 51.5
+          },
+          {
+            "x": 82.5,
+            "y": 51.5
+          },
+          {
+            "x": 82.5,
+            "y": 52.5
+          },
+          {
+            "x": 80.5,
+            "y": 52.5
+          }
+        ]
+      },
+      {
+        "id": "pad-eq-2",
+        "kind": "padEquipment",
+        "partType": "filter",
+        "points": [
+          {
+            "x": 83,
+            "y": 51
+          },
+          {
+            "x": 85,
+            "y": 51
+          },
+          {
+            "x": 85,
+            "y": 53
+          },
+          {
+            "x": 83,
+            "y": 53
+          }
+        ]
+      },
+      {
+        "id": "pad-eq-3",
+        "kind": "padEquipment",
+        "partType": "heater",
+        "points": [
+          {
+            "x": 85.5,
+            "y": 51
+          },
+          {
+            "x": 88.25,
+            "y": 51
+          },
+          {
+            "x": 88.25,
+            "y": 53
+          },
+          {
+            "x": 85.5,
+            "y": 53
+          }
+        ]
+      },
+      {
+        "id": "pad-eq-4",
+        "kind": "padEquipment",
+        "partType": "chlorinator",
+        "points": [
+          {
+            "x": 88.75,
+            "y": 51.7
+          },
+          {
+            "x": 90.25,
+            "y": 51.7
+          },
+          {
+            "x": 90.25,
+            "y": 52.3
+          },
+          {
+            "x": 88.75,
+            "y": 52.3
+          }
+        ]
+      }
+    ],
+    "grading": {
+      "deckArrows": false
+    },
+    "siteLines": [
+      {
+        "id": "fence-1",
+        "kind": "fence",
+        "heightFt": 5,
+        "fenceType": "aluminum",
+        "points": [
+          {
+            "x": 16,
+            "y": 40
+          },
+          {
+            "x": 3,
+            "y": 40
+          },
+          {
+            "x": 3,
+            "y": 122
+          },
+          {
+            "x": 97,
+            "y": 122
+          },
+          {
+            "x": 97,
+            "y": 40
+          },
+          {
+            "x": 78,
+            "y": 40
+          }
+        ],
+        "gates": [
+          {
+            "id": "gate-1",
+            "atFt": 6.5,
+            "widthFt": 4
+          },
+          {
+            "id": "gate-2",
+            "atFt": 280.5,
+            "widthFt": 5
+          }
+        ],
+        "attach": {
+          "start": {
+            "shapeId": "house-1",
+            "side": 5,
+            "t": 0.5384615384615384
+          },
+          "end": {
+            "shapeId": "house-1",
+            "side": 1,
+            "t": 0.4
+          }
+        }
+      }
+    ],
+    "printSettings": {
+      "plumbing": {
+        "fixtures": [
+          {
+            "id": "plumb-sk-1",
+            "kind": "skimmer",
+            "label": "SK-1",
+            "position": {
+              "x": 63.5,
+              "y": 81
+            },
+            "pipeSizeIn": 2
+          },
+          {
+            "id": "plumb-r-1",
+            "kind": "return",
+            "label": "R-1",
+            "position": {
+              "x": 38,
+              "y": 76.42
+            },
+            "pipeSizeIn": 2
+          },
+          {
+            "id": "plumb-r-2",
+            "kind": "return",
+            "label": "R-2",
+            "position": {
+              "x": 54,
+              "y": 76.42
+            },
+            "pipeSizeIn": 2
+          },
+          {
+            "id": "plumb-r-3",
+            "kind": "return",
+            "label": "R-3",
+            "position": {
+              "x": 46,
+              "y": 91.58
+            },
+            "pipeSizeIn": 2
+          },
+          {
+            "id": "plumb-lt-1",
+            "kind": "light",
+            "label": "LT-1",
+            "position": {
+              "x": 46,
+              "y": 76.42
+            },
+            "pipeSizeIn": 1
+          },
+          {
+            "id": "plumb-md-1",
+            "kind": "mainDrain",
+            "label": "MD-1",
+            "position": {
+              "x": 56,
+              "y": 82.5
+            },
+            "pipeSizeIn": 2
+          },
+          {
+            "id": "plumb-md-2",
+            "kind": "mainDrain",
+            "label": "MD-2",
+            "position": {
+              "x": 56,
+              "y": 86
+            },
+            "pipeSizeIn": 2
+          },
+          {
+            "id": "plumb-eq-1",
+            "kind": "equipmentPad",
+            "label": "EQ PAD",
+            "position": {
+              "x": 85.5,
+              "y": 52
+            },
+            "pipeSizeIn": 1
+          }
+        ],
+        "hasAutomaticPoolCover": false
+      }
+    }
+  }
+}

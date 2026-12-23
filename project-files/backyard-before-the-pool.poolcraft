@@ -1,0 +1,544 @@
+{
+  "format": "poolcraft.design",
+  "version": 24,
+  "savedAt": "2026-12-23T19:00:00.000Z",
+  "design": {
+    "shellThicknessIn": 6,
+    "shellThicknessFt": 0.5,
+    "shellWastePercent": 5,
+    "deckThicknessIn": 4,
+    "deckWastePercent": 5,
+    "excavationOverdigFt": 1,
+    "concretePricePerSf": null,
+    "constructionType": "gunite",
+    "jobType": "new",
+    "vinyl": {
+      "bottomType": "hopper",
+      "wallHeightIn": 42,
+      "shallowDepthFt": 3.5,
+      "deepDepthFt": 8,
+      "breakDistanceFt": 20,
+      "hopperLengthFt": 8,
+      "hopperWidthFt": 12,
+      "flatFloorLengthFt": 8,
+      "sideSlopeRunFt": 4,
+      "footerWidthIn": 12,
+      "footerDepthIn": 6,
+      "footerWastePercent": 5,
+      "groutThicknessIn": 2,
+      "groutWastePercent": 5
+    },
+    "fiberglass": {
+      "modelName": "",
+      "lengthFt": 40,
+      "widthFt": 20,
+      "maxDepthFt": 8,
+      "manufacturerGallons": 0,
+      "gravelThicknessIn": 6,
+      "gravelTonsPerCy": 1.35
+    },
+    "structureCoverageIncludes": {
+      "house": true,
+      "pool": true,
+      "spa": true,
+      "deck": false
+    },
+    "showNorthArrow": true,
+    "concreteWidths": false,
+    "siteLines": [
+      {
+        "id": "fence-1",
+        "kind": "fence",
+        "heightFt": 5,
+        "fenceType": "aluminum",
+        "points": [
+          {
+            "x": -12,
+            "y": 52
+          },
+          {
+            "x": -32,
+            "y": 52
+          },
+          {
+            "x": -32,
+            "y": -26
+          },
+          {
+            "x": 62,
+            "y": -26
+          },
+          {
+            "x": 62,
+            "y": 62
+          },
+          {
+            "x": 50,
+            "y": 62
+          }
+        ],
+        "gates": [
+          {
+            "id": "gate-1",
+            "atFt": 8,
+            "widthFt": 4
+          }
+        ]
+      }
+    ],
+    "dimensions": [],
+    "annotations": [],
+    "grading": {
+      "deckArrows": false
+    },
+    "finishes": {
+      "plaster": "pebble-gray",
+      "waterlineTile": "tanStone",
+      "deckColor": "lightGray"
+    },
+    "titleBlock": {
+      "clientName": "",
+      "clientAddress": "",
+      "projectName": "Backyard before the pool",
+      "date": "2026-12-23",
+      "scale": "Fit to sheet",
+      "sheetId": "LP-101",
+      "revision": "1",
+      "constructionType": "gunite"
+    },
+    "shapes": [
+      {
+        "id": "house-1",
+        "kind": "house",
+        "label": "House",
+        "points": [
+          {
+            "x": -12,
+            "y": 42
+          },
+          {
+            "x": 50,
+            "y": 42
+          },
+          {
+            "x": 50,
+            "y": 68
+          },
+          {
+            "x": -12,
+            "y": 68
+          }
+        ],
+        "house": {
+          "openings": [
+            {
+              "id": "o1",
+              "kind": "slidingDoor",
+              "side": 0,
+              "at": 0.42,
+              "level": 1
+            },
+            {
+              "id": "o2",
+              "kind": "doubleWindow",
+              "side": 0,
+              "at": 0.16,
+              "level": 1
+            },
+            {
+              "id": "o3",
+              "kind": "window",
+              "side": 0,
+              "at": 0.62,
+              "level": 1
+            },
+            {
+              "id": "o4",
+              "kind": "doubleWindow",
+              "side": 0,
+              "at": 0.84,
+              "level": 1
+            },
+            {
+              "id": "o5",
+              "kind": "garageDoor",
+              "side": 2,
+              "at": 0.17,
+              "level": 1
+            },
+            {
+              "id": "o6",
+              "kind": "entryDoor",
+              "side": 2,
+              "at": 0.5,
+              "level": 1
+            },
+            {
+              "id": "o7",
+              "kind": "doubleWindow",
+              "side": 2,
+              "at": 0.75,
+              "level": 1
+            },
+            {
+              "id": "o8",
+              "kind": "window",
+              "side": 3,
+              "at": 0.5,
+              "level": 1
+            }
+          ]
+        }
+      },
+      {
+        "id": "patio-1",
+        "kind": "deck",
+        "label": "Existing patio",
+        "points": [
+          {
+            "x": 4,
+            "y": 34
+          },
+          {
+            "x": 26,
+            "y": 34
+          },
+          {
+            "x": 26,
+            "y": 42
+          },
+          {
+            "x": 4,
+            "y": 42
+          }
+        ],
+        "existing": true,
+        "followsPool": false
+      },
+      {
+        "id": "pad-1",
+        "kind": "equipmentPad",
+        "label": "Equip. pad",
+        "points": [
+          {
+            "x": 51,
+            "y": 55
+          },
+          {
+            "x": 59,
+            "y": 55
+          },
+          {
+            "x": 59,
+            "y": 59
+          },
+          {
+            "x": 51,
+            "y": 59
+          }
+        ],
+        "rotationDeg": 0
+      },
+      {
+        "id": "p-1",
+        "kind": "padEquipment",
+        "partType": "pump",
+        "points": [
+          {
+            "x": 51.6,
+            "y": 56.5
+          },
+          {
+            "x": 53.6,
+            "y": 56.5
+          },
+          {
+            "x": 53.6,
+            "y": 57.5
+          },
+          {
+            "x": 51.6,
+            "y": 57.5
+          }
+        ]
+      },
+      {
+        "id": "p-2",
+        "kind": "padEquipment",
+        "partType": "filter",
+        "points": [
+          {
+            "x": 53.8,
+            "y": 56
+          },
+          {
+            "x": 55.8,
+            "y": 56
+          },
+          {
+            "x": 55.8,
+            "y": 58
+          },
+          {
+            "x": 53.8,
+            "y": 58
+          }
+        ]
+      },
+      {
+        "id": "p-3",
+        "kind": "padEquipment",
+        "partType": "heater",
+        "points": [
+          {
+            "x": 55.925,
+            "y": 56
+          },
+          {
+            "x": 58.675,
+            "y": 56
+          },
+          {
+            "x": 58.675,
+            "y": 58
+          },
+          {
+            "x": 55.925,
+            "y": 58
+          }
+        ]
+      },
+      {
+        "id": "m-4",
+        "kind": "model",
+        "modelId": "tree-oak",
+        "points": [
+          {
+            "x": 42,
+            "y": -20.5
+          },
+          {
+            "x": 60,
+            "y": -20.5
+          },
+          {
+            "x": 60,
+            "y": -2.5
+          },
+          {
+            "x": 42,
+            "y": -2.5
+          }
+        ]
+      },
+      {
+        "id": "m-5",
+        "kind": "model",
+        "modelId": "tree-ash",
+        "points": [
+          {
+            "x": -29,
+            "y": -19
+          },
+          {
+            "x": -13,
+            "y": -19
+          },
+          {
+            "x": -13,
+            "y": -3
+          },
+          {
+            "x": -29,
+            "y": -3
+          }
+        ]
+      },
+      {
+        "id": "m-6",
+        "kind": "model",
+        "modelId": "tree-flowering",
+        "points": [
+          {
+            "x": -27,
+            "y": 21
+          },
+          {
+            "x": -15,
+            "y": 21
+          },
+          {
+            "x": -15,
+            "y": 33
+          },
+          {
+            "x": -27,
+            "y": 33
+          }
+        ]
+      },
+      {
+        "id": "m-7",
+        "kind": "model",
+        "modelId": "plant-screen",
+        "points": [
+          {
+            "x": -21.5,
+            "y": -25.35
+          },
+          {
+            "x": -6.5,
+            "y": -25.35
+          },
+          {
+            "x": -6.5,
+            "y": -21.85
+          },
+          {
+            "x": -21.5,
+            "y": -21.85
+          }
+        ]
+      },
+      {
+        "id": "m-8",
+        "kind": "model",
+        "modelId": "plant-screen",
+        "points": [
+          {
+            "x": -5.5,
+            "y": -25.35
+          },
+          {
+            "x": 9.5,
+            "y": -25.35
+          },
+          {
+            "x": 9.5,
+            "y": -21.85
+          },
+          {
+            "x": -5.5,
+            "y": -21.85
+          }
+        ]
+      },
+      {
+        "id": "m-9",
+        "kind": "model",
+        "modelId": "plant-screen",
+        "points": [
+          {
+            "x": 10.5,
+            "y": -25.35
+          },
+          {
+            "x": 25.5,
+            "y": -25.35
+          },
+          {
+            "x": 25.5,
+            "y": -21.85
+          },
+          {
+            "x": 10.5,
+            "y": -21.85
+          }
+        ]
+      },
+      {
+        "id": "m-10",
+        "kind": "model",
+        "modelId": "tree-pine",
+        "points": [
+          {
+            "x": 67,
+            "y": -41
+          },
+          {
+            "x": 81,
+            "y": -41
+          },
+          {
+            "x": 81,
+            "y": -27
+          },
+          {
+            "x": 67,
+            "y": -27
+          }
+        ]
+      },
+      {
+        "id": "m-11",
+        "kind": "model",
+        "modelId": "tree-pine",
+        "points": [
+          {
+            "x": -51,
+            "y": -37
+          },
+          {
+            "x": -37,
+            "y": -37
+          },
+          {
+            "x": -37,
+            "y": -23
+          },
+          {
+            "x": -51,
+            "y": -23
+          }
+        ]
+      },
+      {
+        "id": "m-12",
+        "kind": "model",
+        "modelId": "tree-oak",
+        "points": [
+          {
+            "x": 1,
+            "y": -55
+          },
+          {
+            "x": 23,
+            "y": -55
+          },
+          {
+            "x": 23,
+            "y": -33
+          },
+          {
+            "x": 1,
+            "y": -33
+          }
+        ]
+      },
+      {
+        "id": "m-13",
+        "kind": "model",
+        "modelId": "bed-flowers",
+        "points": [
+          {
+            "x": 56,
+            "y": -1
+          },
+          {
+            "x": 56,
+            "y": 13
+          },
+          {
+            "x": 51,
+            "y": 13
+          },
+          {
+            "x": 51,
+            "y": -1
+          }
+        ],
+        "rotationDeg": 90
+      }
+    ]
+  }
+}
