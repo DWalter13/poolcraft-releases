@@ -2,15 +2,56 @@
 
 Pool design and construction sheets for residential pool builders. Draw the pool, deck and site in 2D, watch the takeoff update as you go, and print a full 11 × 17 construction set as one PDF.
 
-This page holds the Windows installers and update files. It doesn't hold the source code.
+This page holds the Windows installers and update files, and early test versions of Poolcraft for Android tablets. It doesn't hold the source code.
 
-## Download
+**Get it:** [Windows](#windows) · [Android (early test version)](#android-early-test-version)
+
+## Windows
 
 **[Download the latest Windows installer](https://github.com/DWalter13/poolcraft-releases/releases/latest)**, the file named `Poolcraft_<version>_x64-setup.exe`.
 
 - The installer isn't code-signed yet, so Windows may show **"Windows protected your PC"** the first time. Click **More info**, then **Run anyway**.
 - After that, Poolcraft checks for updates each time it opens and offers **Install now** or **Later**. You don't need to come back here.
 - Designs save as `.poolcraft` files. Double-click one to open it in Poolcraft.
+
+## Android (early test version)
+
+**[Download Poolcraft for Android](https://github.com/DWalter13/poolcraft-releases/releases/tag/android)**, the file named `Poolcraft_<version>_android.apk`. Open this page on the tablet itself.
+
+Poolcraft for Android is still in development. This early version is for testers, so expect rough edges and save your designs to files as you go.
+
+**What you need**
+
+- A tablet with Android 8 or newer and a 64-bit ARM processor, which current Samsung Galaxy Tabs and most other tablets have. It installs on a phone too, but the screen is too small to draw a pool on.
+- Fingers are enough. A pen, like the S Pen, adds sketching and handwriting.
+- Your tester key, the same kind the Windows version asks for.
+
+**Install it**
+
+1. On the tablet, open the download page above and tap the `.apk` file under **Assets**.
+2. Open the file from the download notice, or from **Downloads** in your Files app.
+3. The first time, Android asks you to allow installs from your browser. Allow it, go back and tap **Install**.
+4. Open Poolcraft and enter your tester key.
+
+**Update it**
+
+The Android version doesn't update itself yet. When there's a new one, download it from the same page and install it right over the old one. Your key and the design you had open stay.
+
+**What's in it**
+
+It's the same Poolcraft as on Windows: the drawing tools, vinyl, gunite and fiberglass pools, liner replacements, takeoff, 3D view and the full PDF sheet set. A `.poolcraft` file opens on both. The tablet adds:
+
+- **Sketch to shapes.** Draw a rough shape with a pen and it becomes a clean pool, steps, deck, house, fence or line.
+- **Written sizes and notes.** Write `16'6"` beside a side and that side takes the size. Write a note and it becomes a typed callout. The first time, the tablet downloads its handwriting reader (about 20 MB); after that it works offline.
+- **Touch.** Pinch to zoom, drag two fingers to pan, hold a finger still for Delete, Duplicate, Undo and Redo, and go full screen for more room to draw.
+
+**Not there yet:** opening a design by tapping its file (use **File > Open**), reopening recent designs after Poolcraft closes, and updates on their own. The 3D view and photo renders can be slow on some tablets.
+
+Something wrong? **Help > Report a problem…** sends us a note and the open design.
+
+![Poolcraft on an Android tablet: a pool, steps and deck sketched with a pen, after writing 36 feet beside the deck made that side 36 feet](images/android-write-size.jpg)
+
+![The 3D view of the sample project on an Android tablet: house, pergola, pool, loungers and trees](images/android-3d.jpg)
 
 ## The new look
 
@@ -148,4 +189,4 @@ The spec and equipment sheet (LP-107) shipped in 0.1.93, grading and drainage in
 ### Later
 
 - **Signed Windows installer**, so Windows stops showing the "protected your PC" warning.
-- **Android app** for working on a tablet or phone, including the job site: the stake list, dig depths and A/B measurements from the saved design.
+- **Full release of Poolcraft for Android.** Early test versions are [here now](#android-early-test-version). Tools for the job site come later: the stake list, dig depths and A/B measurements from the saved design.
