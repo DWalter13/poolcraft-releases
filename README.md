@@ -79,9 +79,21 @@ What changed:
 
 ### Light theme, with a fiberglass model
 
-![Poolcraft in the light theme with a River Pools D36 fiberglass model placed in the example design](images/after-light-fiberglass.png)
+![Poolcraft in the light theme with a fiberglass model placed in the example design](images/after-light-fiberglass.png)
 
 ## What Poolcraft does
+
+### New since 0.1.201
+
+- **Raised walls with sheer descents:** stone, veneer, tile or stucco walls on the pool's edge, with a cap and sheers, on their own sheet, LP-104W.
+- **Colors and finishes:** liner patterns, plaster, tile, fiberglass shell, water and deck colors, shown in 3D and listed on the takeoff and LP-107.
+- **Coping stones and cover lids:** travertine, limestone, bluestone, granite, brick or pavers, and an automatic cover box that shows its motor side.
+- **Saw cuts:** lay a grid over the concrete from the spacing you type, then drag or delete cuts. LP-101 prints the footage.
+- **Concrete widths** off each pool edge fill in by themselves. Double-click one to change it.
+- **Houses with doors, windows and real roofs** in 3D, five fence types, and a better-looking 3D view.
+- **Fences** close on their first point, stay open with three sides, or attach to the house and follow it.
+- **Settings:** your company name and logo on every sheet, which sheets a job has, and the depths, corners and coping new pools start with.
+- **Radius corners** on new vinyl pools, drawn on LP-104 the way a liner drawing shows them.
 
 ### Draw
 
@@ -116,8 +128,8 @@ What changed:
 
 - Vinyl pools get depth profiles with a hopper, sport or flat floor, plus pool kit, liner and A/B sheets. Sport bottoms and short hopper pools draw correctly on the dig sheet (new in 0.1.126).
 - Gunite pools get a wall section, rebar schedule and standard details, and Live Takeoff lists the rebar to order (new in 0.1.114).
-- Fiberglass: pick from 35 River Pools shells and the pool takes the model's real outline, steps, bench and tanning ledge, with the maker's gallons, depths and surface area. The model name prints in the middle of the pool, and the plan shows it as a shell with a bead line, radius steps and rounded benches (new in 0.1.116).
-- Every River Pools dig sheet comes with Poolcraft, so LP-106 shows the picked model's sheet with nothing to import (new in 0.1.116).
+- Fiberglass: 35 fiberglass models built in. Pick one and the pool takes the model's real outline, steps, bench and tanning ledge, with the maker's gallons, depths and surface area. The model name prints in the middle of the pool, and the plan shows it as a shell with a bead line, radius steps and rounded benches (new in 0.1.116).
+- Every built-in model's dig sheet comes with Poolcraft, so LP-106 shows the picked model's sheet with nothing to import (new in 0.1.116).
 
 ### Liner replacement
 
@@ -145,7 +157,7 @@ New in 0.1.163, and still a work in progress: some sizes are stand-ins.
 
 New in 0.1.196.
 
-- The **Models** tab in the side dock holds 30 models in 8 groups: trees, shrubs and plants, rocks, patio furniture, shade (an umbrella and a pergola), fire pits, outdoor kitchens and lights. Search by name, then drag one onto the drawing, or click it and click where it goes.
+- The **Models** tab in the side dock holds 115 models in 11 groups, among them trees, planting beds, rocks, patio furniture, pavilions, fireplaces, outdoor kitchens, lights and play sets. Search by name, then drag one onto the drawing, or click it and click where it goes.
 - Models show as plan symbols on the drawing, on their own layer, and as the real thing in the 3D view and photo renders. Trees grow their own branches. Move, turn, resize and duplicate them like any box, and set a height in Properties.
 - **Import model…** brings in your own models: `.glb`, `.gltf`, `.obj`, `.fbx` and `.dae`. From SketchUp, export as Collada (`.dae`) or glTF. Poolcraft asks what units the model was drawn in, and keeps it inside the `.poolcraft` file.
 - The sample project now has its pergola over the patio, a table, loungers and a few trees.
@@ -170,8 +182,9 @@ Every sheet carries the same title block with the client, address, pool size, de
 | LP-104 Gunite details | Skimmer, main drain, light niche, return, steps, and coping, tile and bond beam (gunite, new in 0.1.114) |
 | LP-104A A/B | Field A/B measurement sheet at 18" or 24" spacing (vinyl); on a liner replacement, the tapes as measured |
 | LP-104B Liner order | Liner order for any liner maker: the job, the liner, the pool as measured, the floor, steps and notes (liner replacement, new in 0.1.149) |
+| LP-104W Raised walls | Each raised wall with its section, sheer descents and amounts (new in 0.1.272) |
 | LP-105 Plumbing | Home runs from each fixture to the equipment pad, with the pump, filter, heater and chlorinator drawn on the pad (new in 0.1.159) |
-| LP-106 Mfr dig sheet | The maker's dig sheet for a fiberglass model, built in for all 35 River Pools models (new in 0.1.116), or imported from your own PDF |
+| LP-106 Mfr dig sheet | The maker's dig sheet for a fiberglass model, for all 35 built-in models (new in 0.1.116), or imported from your own PDF |
 | LP-107 Specs | Equipment schedule, finishes, safety items and general notes, filled from the design where it can (new in 0.1.93) |
 
 **Add your own sheets** (new in 0.1.111): Sheets > Add sheet… or the + beside the sheet tabs adds a plan sheet, like LP-101A Grading and drainage, that shows the LP-101 plan at the same scale with only the layers you pick. Name it, number it and place it anywhere in the set, and leave that layer off LP-101 so it prints once. A **Staking plan** sheet (new in 0.1.130) shows the stakes and control points with a staking table: the tape from each control point, and how far along and out from the line between them.
@@ -184,7 +197,7 @@ Every sheet carries the same title block with the client, address, pool size, de
 
 1. **Proposal from the same file.** A one-sheet customer proposal with the 3D picture, the layout, the options and the price, updated as the design changes.
 
-The spec and equipment sheet (LP-107) shipped in 0.1.93, grading and drainage in 0.1.106, adding your own sheets in 0.1.111, the gunite sheet pack in 0.1.114, existing decks and built-in dig sheets in 0.1.116, polar snapping in 0.1.119, corner steps, acrylic steps and ladders in 0.1.125, dig sheet fixes for sport bottoms and short hoppers in 0.1.126, staking points in 0.1.130, coping on the pool in 0.1.135, pool fittings on the drawing in 0.1.141, the unsaved-changes question in 0.1.146, liner replacement mode in 0.1.149, the aerial backdrop in 0.1.153, the quick tour and help pages in 0.1.156, diving boards, slides, water features, covers and pad equipment in 0.1.159, the 3D view (still a work in progress) in 0.1.163, the two-column tool rail with the backdrop in the Survey tab in 0.1.171, photo renders in 0.1.191, the Models tab with your own model imports in 0.1.196, and Report a problem in 0.1.201.
+The spec and equipment sheet (LP-107) shipped in 0.1.93, grading and drainage in 0.1.106, adding your own sheets in 0.1.111, the gunite sheet pack in 0.1.114, existing decks and built-in dig sheets in 0.1.116, polar snapping in 0.1.119, corner steps, acrylic steps and ladders in 0.1.125, dig sheet fixes for sport bottoms and short hoppers in 0.1.126, staking points in 0.1.130, coping on the pool in 0.1.135, pool fittings on the drawing in 0.1.141, the unsaved-changes question in 0.1.146, liner replacement mode in 0.1.149, the aerial backdrop in 0.1.153, the quick tour and help pages in 0.1.156, diving boards, slides, water features, covers and pad equipment in 0.1.159, the 3D view (still a work in progress) in 0.1.163, the two-column tool rail with the backdrop in the Survey tab in 0.1.171, photo renders in 0.1.191, the Models tab with your own model imports in 0.1.196, Report a problem in 0.1.201, and raised walls in 0.1.272.
 
 ### Later
 
